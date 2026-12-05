@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWS Measure — Sound, Word, Story</title><meta name="description" content="SWS Measure is a prototype demonstration of assessment and decision-support tools for educators: reading accuracy, correct words per minute, a sentence dictation rubric, and comprehension.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css"></head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Sound, Word, Story — home">
+      <svg class="brand-mark" width="72" height="48" viewBox="0 0 72 48" role="img" aria-label="Sound, Word, Story bridge mark">
+        <path d="M4 34 Q36 6 68 34" fill="none" stroke="#111111" stroke-width="3"/>
+        <rect x="3" y="34" width="12" height="12" fill="#4D96FF" stroke="#111111" stroke-width="2"/>
+        <circle cx="26" cy="40" r="7" fill="#FF6B9D" stroke="#111111" stroke-width="2"/>
+        <polygon points="42,46 50,33 58,46" fill="#FFD93D" stroke="#111111" stroke-width="2"/>
+        <rect x="60" y="36" width="11" height="10" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+      </svg>
+      <span class="brand-word">Sound, Word, Story<small>One system. Three stages.</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="approach.html">The SWS Approach</a></li>
+        <li><a href="system.html">The Learning System</a></li>
+        <li><a href="profiles.html">Presentation Profiles</a></li>
+        <li><a href="resources.html">Explore Resources</a></li>
+        <li><a href="studio.html">SWS Studio</a></li>
+        <li><a href="measure.html" class="active" aria-current="page">SWS Measure</a></li>
+        <li><a href="lab.html">Research &amp; Development</a></li>
+        <li><a href="community.html">Educator Community</a></li>
+        <li><a href="about.html">About SWS</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="dev-banner"><strong>In development — pre-pilot.</strong> SWS is being prepared for educator and classroom validation. It is not validated or proven. <a href="lab.html">See the roadmap</a>.</p>
+</header>
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick"></span>SWS Measure · Prototype demonstration</p>
+      <h1>SWS Measure</h1>
+      <p class="lede">Assessment and decision support for educators — a demonstration of the tools SWS Measure will offer, built around the same target patterns taught in Sound, Word, Story.</p>
+      <div class="callout callout-yellow">
+        <span class="proto-tag">Prototype demonstration</span>
+        <p><strong>Prototype demonstration. All data shown is sample data.</strong> SWS Measure collects no identifiable student information, makes no diagnostic claims, and does not determine disabilities or eligibility. Instructional suggestions are decision support for a professional, not automated placement.</p>
+      </div>
+
+      <h2>Assessment types</h2>
+      <p>SWS Measure organises checks by purpose, so each result points at a next instructional step rather than a score on its own.</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Daily instructional observations</h3>
+          <p>Brief notes an educator makes during teaching — which sounds a learner blends, which target words they read, and where they hesitate. These observations guide the next lesson, not a formal score.</p>
+        </article>
+        <article class="card">
+          <h3>Independent Check</h3>
+          <p>A short check of a target pattern, such as -ang or -ing, read or spelled without help. It shows what a learner can do on their own right now.</p>
+        </article>
+        <article class="card">
+          <h3>Transfer Check</h3>
+          <p>A check of the same pattern in new words or a new sentence, away from the page where it was taught. It shows whether the learning travels beyond the teaching page.</p>
+        </article>
+        <article class="card">
+          <h3>Retention Check</h3>
+          <p>A repeat check after time has passed since the pattern was taught. It shows whether the learning has held, or whether it needs revisiting.</p>
+        </article>
+        <article class="card">
+          <h3>Benchmark</h3>
+          <p>A broader check across the patterns taught so far, used to step back and look at progress over a longer stretch of teaching. It informs planning, not placement.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Working calculators</h2>
+        <p class="lede">Try the calculators below. They run entirely in your browser — nothing is saved or sent anywhere. The demonstration words used here are <strong>ring, sing, king, wing, sang, bang, rang,</strong> and <strong>hang</strong>, from the target patterns <strong>-ang</strong> and <strong>-ing</strong>.</p>
+      </div>
+      <div class="calc-grid">
+        <article class="card">
+          <h3>Reading accuracy</h3>
+          <p>Enter the words attempted and the errors made while reading aloud.</p>
+          <form id="accuracy-form" novalidate>
+            <div class="field">
+              <label for="acc-attempted">Words attempted</label>
+              <input type="number" id="acc-attempted" min="1" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="acc-errors">Errors</label>
+              <input type="number" id="acc-errors" min="0" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="acc-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Calculate accuracy</button>
+          </form>
+          <div class="calc-result" id="acc-result" aria-live="polite" hidden></div>
+          <p class="hint">Commonly used descriptive bands, shown for demonstration — SWS has not validated cut scores: 95–100% Independent, 90–94% Instructional, below 90% Frustration.</p>
+        </article>
+
+        <article class="card">
+          <h3>Correct words per minute</h3>
+          <p>Enter the words read correctly and the time taken, in seconds.</p>
+          <form id="cwpm-form" novalidate>
+            <div class="field">
+              <label for="cwpm-correct">Words read correctly</label>
+              <input type="number" id="cwpm-correct" min="0" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="cwpm-seconds">Seconds taken</label>
+              <input type="number" id="cwpm-seconds" min="1" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="cwpm-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Calculate CWPM</button>
+          </form>
+          <div class="calc-result" id="cwpm-result" aria-live="polite" hidden></div>
+          <p class="hint">Correct words per minute (CWPM) is the number of words read correctly in one minute. It is a fluency measure, not a judgement of a learner.</p>
+        </article>
+
+        <article class="card">
+          <h3>Sentence dictation rubric</h3>
+          <p>Sample rubric for demonstration. Score each criterion 0, 1, or 2 for a dictated sentence using a target word such as <strong>sing</strong> or <strong>bang</strong>.</p>
+          <form id="dictation-form" novalidate>
+            <div class="field">
+              <label for="rub-all-sounds">All sounds represented</label>
+              <select id="rub-all-sounds" class="rubric-score">
+                <option value="0">0 — Not yet</option>
+                <option value="1">1 — Partly</option>
+                <option value="2">2 — Yes</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rub-order">Correct letter order</label>
+              <select id="rub-order" class="rubric-score">
+                <option value="0">0 — Not yet</option>
+                <option value="1">1 — Partly</option>
+                <option value="2">2 — Yes</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rub-pattern">Target pattern spelled correctly (-ang/-ing)</label>
+              <select id="rub-pattern" class="rubric-score">
+                <option value="0">0 — Not yet</option>
+                <option value="1">1 — Partly</option>
+                <option value="2">2 — Yes</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rub-spaces">Spaces between words</label>
+              <select id="rub-spaces" class="rubric-score">
+                <option value="0">0 — Not yet</option>
+                <option value="1">1 — Partly</option>
+                <option value="2">2 — Yes</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rub-capital">Capital letter and period as taught</label>
+              <select id="rub-capital" class="rubric-score">
+                <option value="0">0 — Not yet</option>
+                <option value="1">1 — Partly</option>
+                <option value="2">2 — Yes</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit">Calculate total</button>
+          </form>
+          <div class="calc-result" id="dictation-result" aria-live="polite" hidden></div>
+        </article>
+
+        <article class="card">
+          <h3>Comprehension</h3>
+          <p>Enter how many questions were answered correctly on your own, and how many with support, out of the same total.</p>
+          <form id="comprehension-form" novalidate>
+            <div class="field">
+              <label for="comp-own">Questions answered correctly on your own</label>
+              <input type="number" id="comp-own" min="0" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="comp-supported">Questions answered correctly with support</label>
+              <input type="number" id="comp-supported" min="0" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="comp-total">Total questions</label>
+              <input type="number" id="comp-total" min="1" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="comp-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Calculate comprehension</button>
+          </form>
+          <div class="calc-result" id="comp-result" aria-live="polite" hidden></div>
+          <p class="hint">The gap between the independent and supported results informs instructional support decisions — it shows what support makes possible that a learner cannot yet do alone.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Decision log — demonstration</h2>
+        <p class="lede">A decision log records what was checked, what happened, and what the educator decided to do next. The rows below are demonstration data only.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption class="visually-hidden">Sample decision log — demonstration data only</caption>
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Check type</th><th scope="col">Result</th><th scope="col">Next instructional step</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Sample — Week 1</td><td>Independent Check</td><td>Sample learner A — 8 of 10 -ing words read correctly</td><td>Re-teach -ing with Sound &amp; Word page</td></tr>
+            <tr><td>Sample — Week 2</td><td>Transfer Check</td><td>Sample learner B — target word read in a new sentence</td><td>Move target word to Story</td></tr>
+            <tr><td>Sample — Week 3</td><td>Retention Check</td><td>Sample learner C — -ang words spelled correctly after a break</td><td>Continue current placement</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">Sample learner A/B/C — demonstration data only. No real student names or results are shown here.</p>
+      <div class="callout callout-cream">
+        <h3>About data in this demonstration</h3>
+        <p class="mb-0">SWS Measure does not store data in this demonstration. In a future version, educator-entered data would stay under the educator's control.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="honest-note">
+      <strong>Honest status.</strong> Sound, Word, Story is in development and preparing for educator and classroom validation. It is not empirically validated, commercially established, widely adopted, or proven to improve outcomes. Tools on this site are prototypes or demonstrations unless labeled otherwise. No testimonials, research findings, partnerships, or student data are presented anywhere on this site, because none have been established yet.
+    </div>
+    <div class="foot-grid">
+      <div>
+        <h2>Sound, Word, Story</h2>
+        <p>The foundations stay. The learning evolves.</p>
+        <p>An adaptable literacy ecosystem for meaningful foundational reading instruction — teacher-led, universally designed, built for every age and ability.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="approach.html">The SWS Approach</a></li>
+          <li><a href="system.html">The Learning System</a></li>
+          <li><a href="profiles.html">Presentation Profiles</a></li>
+          <li><a href="resources.html">Explore Resources</a></li>
+          <li><a href="lab.html">Research &amp; Development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Educator workspace</h3>
+        <ul>
+          <li><a href="studio.html">SWS Studio <span class="demo-tag">Prototype</span></a></li>
+          <li><a href="measure.html">SWS Measure <span class="demo-tag">Prototype</span></a></li>
+          <li><a href="community.html">Educator Community</a></li>
+          <li><a href="about.html">About SWS</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">Design System v1.1. Fonts: Archivo Black, Lexend, Atkinson Hyperlegible. Colors and shapes follow the binding legend: blue square = consonant, pink circle = vowel, yellow triangle = tricky part, white bar = taught chunk, yellow highlight = target word only.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/measure.js"></script></body></html>

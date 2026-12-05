@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation Profiles — Sound, Word, Story</title><meta name="description" content="Four presentation profiles — Discover, Explore, Connect, Apply — change how the same Sound, Word, Story skill is presented, never its difficulty or reading level. A prototype demonstration.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css"></head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Sound, Word, Story — home">
+      <svg class="brand-mark" width="72" height="48" viewBox="0 0 72 48" role="img" aria-label="Sound, Word, Story bridge mark">
+        <path d="M4 34 Q36 6 68 34" fill="none" stroke="#111111" stroke-width="3"/>
+        <rect x="3" y="34" width="12" height="12" fill="#4D96FF" stroke="#111111" stroke-width="2"/>
+        <circle cx="26" cy="40" r="7" fill="#FF6B9D" stroke="#111111" stroke-width="2"/>
+        <polygon points="42,46 50,33 58,46" fill="#FFD93D" stroke="#111111" stroke-width="2"/>
+        <rect x="60" y="36" width="11" height="10" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+      </svg>
+      <span class="brand-word">Sound, Word, Story<small>One system. Three stages.</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="approach.html">The SWS Approach</a></li>
+        <li><a href="system.html">The Learning System</a></li>
+        <li><a href="profiles.html" class="active" aria-current="page">Presentation Profiles</a></li>
+        <li><a href="resources.html">Explore Resources</a></li>
+        <li><a href="studio.html">SWS Studio</a></li>
+        <li><a href="measure.html">SWS Measure</a></li>
+        <li><a href="lab.html">Research &amp; Development</a></li>
+        <li><a href="community.html">Educator Community</a></li>
+        <li><a href="about.html">About SWS</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="dev-banner"><strong>In development — pre-pilot.</strong> SWS is being prepared for educator and classroom validation. It is not validated or proven. <a href="lab.html">See the roadmap</a>.</p>
+</header>
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick"></span>Presentation Profiles</p>
+      <h1>Same skill, four presentations</h1>
+      <p class="lede">A profile changes how a page looks and feels. It never changes what is taught.</p>
+      <div class="callout callout-yellow">
+        <p><span class="proto-tag">Prototype demonstration</span></p>
+        <h2 class="mt-0">Profiles control presentation — nothing else</h2>
+        <p class="mb-0">A presentation profile controls <strong>presentation only</strong>: type size, spacing, illustration treatment, and how plain or decorative the framing is. It never changes instructional difficulty, and it never sets a reading level or an ability level. The skill on this page — the word <strong>ring</strong>, pattern <strong>-ing</strong> — is the same skill in every profile below. What changes is how it is presented, so the same page can fit an early-years classroom, an elementary classroom, an adolescent learner, or an adult learner without reteaching the system.</p>
+      </div>
+
+      <h2>Choose a profile</h2>
+      <div class="profile-switcher" role="group" aria-label="Presentation profile">
+        <button type="button" data-profile="discover" aria-pressed="true"><span class="swatch sq"></span>Discover — Early years</button>
+        <button type="button" data-profile="explore" aria-pressed="false"><span class="swatch ci"></span>Explore — Elementary</button>
+        <button type="button" data-profile="connect" aria-pressed="false"><span class="swatch tr"></span>Connect — Adolescent</button>
+        <button type="button" data-profile="apply" aria-pressed="false"><span class="swatch ba"></span>Apply — Adult</button>
+      </div>
+
+      <h3 id="profile-about-heading">About this presentation</h3>
+      <p id="profile-about" aria-live="polite">Discover is the roomiest, largest presentation, for early-years learners. Type and sound blocks are at their largest, spacing is at the Roomy setting, and the page carries the fullest decorative framing, so the youngest readers get the most air around every sound and the clearest possible start point on the page.</p>
+      <p class="muted">Recommended contexts are suggestions for where each presentation tends to fit, not a placement rule and not a reading level. The teacher chooses the profile; the skill stays the same.</p>
+
+      <h2>Live sample — the same skill in every profile</h2>
+      <p>Target word <strong>ring</strong>, pattern <strong>-ing</strong>. Switch profiles above, or change the accessibility controls below, and watch this one page change.</p>
+
+      <div class="ws-page profile-discover" id="profile-preview" data-text="large" data-density="roomy" data-color="full">
+        <div class="header-bar">
+          <p class="ws-title">Ring</p>
+          <span class="stage-tag">Sound • Word</span>
+        </div>
+        <div class="ws-inner">
+          <p class="muted">Name: ______________________ &nbsp; Date: __________</p>
+          <div class="step-card">
+            <span class="step-chip chip-blue">Step 1 — Sound It</span>
+            <p class="ws-instruction">Tap each sound.</p>
+            <div class="sound-blocks" aria-label="Sounds in ring: r, i, ng">
+              <span class="sound-block square">r</span>
+              <span class="sound-block circle">i</span>
+              <span class="sound-block bar">ng</span>
+            </div>
+            <p>/r/ &nbsp;/i/ &nbsp;/ng/</p>
+          </div>
+          <div class="step-card">
+            <span class="step-chip chip-pink">Step 2 — Build the Word</span>
+            <p class="ws-instruction">Join the sounds together.</p>
+            <div class="sound-blocks" aria-label="Build the word ring">
+              <span class="sound-block square">r</span>
+              <span class="sound-block circle">i</span>
+              <span class="sound-block bar">ng</span>
+            </div>
+          </div>
+          <div class="step-card">
+            <span class="step-chip chip-yellow">Step 3 — Read the Word</span>
+            <p class="ws-instruction js-step3-instruction">Say the word: ring.</p>
+            <span class="target-chip">ring</span>
+            <p>Practice words: <span class="tag-chip">sing</span> <span class="tag-chip">king</span> <span class="tag-chip">wing</span></p>
+          </div>
+          <div class="legend-strip" aria-label="Shape legend">
+            <span class="legend-item"><span class="shape square"></span> Square = consonant</span>
+            <span class="legend-item"><span class="shape circle"></span> Circle = vowel</span>
+            <span class="legend-item"><span class="shape triangle"></span> Triangle = tricky part</span>
+            <span class="legend-item"><span class="shape bar"></span> Bar = taught chunk</span>
+            <span class="legend-item"><span class="shape swatches"></span> Yellow = target word</span>
+          </div>
+          <p class="done-check"><span class="check-box" aria-hidden="true"></span> I can read ring.</p>
+        </div>
+        <div class="teacher-strip"><span>Skill: -ing word family</span><span>Pattern: -ing</span><span class="js-spacing">Spacing: Roomy</span><span>Date: ______</span></div>
+        <p class="page-no">Page 1</p>
+      </div>
+
+      <h2>Accessibility controls</h2>
+      <p>These controls change the live sample above. They are presentation choices, not difficulty settings.</p>
+      <form id="accessibility-controls" action="#" onsubmit="return false;">
+        <fieldset>
+          <legend>Text size</legend>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="text-size" value="standard"> Standard</label>
+            <label class="radio-pill"><input type="radio" name="text-size" value="large" checked> Large</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Visual density</legend>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="density" value="roomy" checked> Roomy</label>
+            <label class="radio-pill"><input type="radio" name="density" value="standard"> Standard</label>
+            <label class="radio-pill"><input type="radio" name="density" value="compact"> Compact</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Presentation color</legend>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="color" value="full" checked> Full color</label>
+            <label class="radio-pill"><input type="radio" name="color" value="grayscale"> Grayscale</label>
+            <label class="radio-pill"><input type="radio" name="color" value="ink-saving"> Ink-saving</label>
+          </div>
+          <p class="hint">Grayscale and ink-saving keep the shapes doing their jobs — square, circle, and bar still mark consonant, vowel, and chunk — so the page still works without color.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Response method</legend>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="response" value="say" checked> Say it</label>
+            <label class="radio-pill"><input type="radio" name="response" value="point"> Point to it</label>
+            <label class="radio-pill"><input type="radio" name="response" value="write"> Write it</label>
+          </div>
+          <p class="hint">This changes only the instruction line in Step 3 of the sample above.</p>
+        </fieldset>
+      </form>
+
+      <h2>Compare two profiles</h2>
+      <p>See the same <strong>ring</strong> skill in two presentations at once.</p>
+      <p><button type="button" class="btn" id="compare-toggle" aria-pressed="false" aria-expanded="false">Compare two profiles</button></p>
+      <div id="compare-area" hidden>
+        <div class="grid-2">
+          <div class="field">
+            <label for="compare-a">First profile</label>
+            <select id="compare-a">
+              <option value="discover" selected>Discover — Early years</option>
+              <option value="explore">Explore — Elementary</option>
+              <option value="connect">Connect — Adolescent</option>
+              <option value="apply">Apply — Adult</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="compare-b">Second profile</label>
+            <select id="compare-b">
+              <option value="discover">Discover — Early years</option>
+              <option value="explore">Explore — Elementary</option>
+              <option value="connect">Connect — Adolescent</option>
+              <option value="apply" selected>Apply — Adult</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div>
+            <h3 id="compare-a-heading">Discover</h3>
+            <div class="ws-page profile-discover" id="compare-preview-a" data-text="large" data-density="roomy" data-color="full"></div>
+          </div>
+          <div>
+            <h3 id="compare-b-heading">Apply</h3>
+            <div class="ws-page profile-apply" id="compare-preview-b" data-text="standard" data-density="compact" data-color="full"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="honest-note">
+      <strong>Honest status.</strong> Sound, Word, Story is in development and preparing for educator and classroom validation. It is not empirically validated, commercially established, widely adopted, or proven to improve outcomes. Tools on this site are prototypes or demonstrations unless labeled otherwise. No testimonials, research findings, partnerships, or student data are presented anywhere on this site, because none have been established yet.
+    </div>
+    <div class="foot-grid">
+      <div>
+        <h2>Sound, Word, Story</h2>
+        <p>The foundations stay. The learning evolves.</p>
+        <p>An adaptable literacy ecosystem for meaningful foundational reading instruction — teacher-led, universally designed, built for every age and ability.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="approach.html">The SWS Approach</a></li>
+          <li><a href="system.html">The Learning System</a></li>
+          <li><a href="profiles.html" class="active" aria-current="page">Presentation Profiles</a></li>
+          <li><a href="resources.html">Explore Resources</a></li>
+          <li><a href="lab.html">Research &amp; Development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Educator workspace</h3>
+        <ul>
+          <li><a href="studio.html">SWS Studio <span class="demo-tag">Prototype</span></a></li>
+          <li><a href="measure.html">SWS Measure <span class="demo-tag">Prototype</span></a></li>
+          <li><a href="community.html">Educator Community</a></li>
+          <li><a href="about.html">About SWS</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">Design System v1.1. Fonts: Archivo Black, Lexend, Atkinson Hyperlegible. Colors and shapes follow the binding legend: blue square = consonant, pink circle = vowel, yellow triangle = tricky part, white bar = taught chunk, yellow highlight = target word only.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script><script src="assets/js/profiles.js"></script></body></html>
