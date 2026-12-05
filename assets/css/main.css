@@ -664,6 +664,15 @@ legend { font-weight: 800; padding: 0 8px; }
   .blend-bridge .bridge-fill { transition: none; }
 }
 
+/* ---------- Presentation profiles (presentation only, never difficulty) ---------- */
+.ws-page.profile-discover { font-size: 1.12rem; }
+.ws-page.profile-discover .sound-block { width: 72px; height: 72px; }
+.ws-page.profile-discover .step-card { padding: 26px; }
+.ws-page.profile-connect { box-shadow: none; }
+.ws-page.profile-connect .step-card { box-shadow: none; padding: 18px; }
+.ws-page.profile-apply { box-shadow: none; font-size: 0.98rem; }
+.ws-page.profile-apply .step-card { box-shadow: none; padding: 16px; margin: 14px 0; }
+
 /* ---------- Print ---------- */
 @media print {
   body { background: var(--white); font-size: 12pt; }

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound, Word, Story — The foundations stay. The learning evolves.</title>
+<meta name="description" content="Sound, Word, Story is an adaptable literacy ecosystem that helps educators create meaningful foundational reading experiences for every learner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Sound, Word, Story — home">
+      <svg class="brand-mark" width="72" height="48" viewBox="0 0 72 48" role="img" aria-label="Sound, Word, Story bridge mark">
+        <path d="M4 34 Q36 6 68 34" fill="none" stroke="#111111" stroke-width="3"/>
+        <rect x="3" y="34" width="12" height="12" fill="#4D96FF" stroke="#111111" stroke-width="2"/>
+        <circle cx="26" cy="40" r="7" fill="#FF6B9D" stroke="#111111" stroke-width="2"/>
+        <polygon points="42,46 50,33 58,46" fill="#FFD93D" stroke="#111111" stroke-width="2"/>
+        <rect x="60" y="36" width="11" height="10" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+      </svg>
+      <span class="brand-word">Sound, Word, Story<small>One system. Three stages.</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="approach.html">The SWS Approach</a></li>
+        <li><a href="system.html">The Learning System</a></li>
+        <li><a href="profiles.html">Presentation Profiles</a></li>
+        <li><a href="resources.html">Explore Resources</a></li>
+        <li><a href="studio.html">SWS Studio</a></li>
+        <li><a href="measure.html">SWS Measure</a></li>
+        <li><a href="lab.html">Research &amp; Development</a></li>
+        <li><a href="community.html">Educator Community</a></li>
+        <li><a href="about.html">About SWS</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="dev-banner"><strong>In development — pre-pilot.</strong> SWS is being prepared for educator and classroom validation. It is not validated or proven. <a href="lab.html">See the roadmap</a>.</p>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Sound, Word, Story — a literacy ecosystem</p>
+        <h1 id="hero-heading">The foundations stay.<br>The learning evolves.</h1>
+        <p class="lede">Sound, Word, Story is an adaptable literacy ecosystem designed to help educators create meaningful foundational reading experiences for every learner.</p>
+        <p class="prose">Systematic sound-spelling instruction, kept intact — with the freedom to adapt vocabulary, context, presentation, and support to the learner in front of you.</p>
+        <div class="btn-row">
+          <a class="btn btn-accent" href="approach.html">Explore the approach</a>
+          <a class="btn" href="studio.html">Experience SWS Studio</a>
+        </div>
+        <p class="no-print-note"><span class="demo-tag">Interactive demo</span><br>Try the word builder on the right. It uses the reference placement: Year 1 → Unit 7 → Step 1 → Cycle A, pattern -ing.</p>
+      </div>
+      <div class="hero-demo">
+        <div class="bridge-motif" aria-hidden="true">
+          <svg viewBox="0 0 560 120" role="presentation">
+            <path d="M10 108 Q280 -20 550 108" fill="none" stroke="#111111" stroke-width="5"/>
+            <path d="M10 108 Q280 10 550 108" fill="none" stroke="#111111" stroke-width="2.5"/>
+            <rect x="60" y="72" width="34" height="34" fill="#4D96FF" stroke="#111111" stroke-width="2.5"/>
+            <circle cx="190" cy="90" r="19" fill="#FF6B9D" stroke="#111111" stroke-width="2.5"/>
+            <polygon points="300,106 322,64 344,106" fill="#FFD93D" stroke="#111111" stroke-width="2.5"/>
+            <rect x="420" y="76" width="64" height="30" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <div class="ws-page profile-explore" id="hero-builder">
+          <div class="header-bar">
+            <p class="ws-title">Ring</p>
+            <span class="stage-tag">Sound • Word</span>
+          </div>
+          <div class="ws-inner">
+            <p class="ws-instruction">Tap each sound. Build the word. Read it.</p>
+            <div class="btn-row no-print" role="group" aria-label="Word builder steps">
+              <button class="btn btn-small" type="button" data-build-step="sound" aria-pressed="false">1 — Sound it</button>
+              <button class="btn btn-small" type="button" data-build-step="build" aria-pressed="false">2 — Build it</button>
+              <button class="btn btn-small btn-accent" type="button" data-build-step="read" aria-pressed="false">3 — Read it</button>
+              <button class="btn btn-small" type="button" data-build-reset>Reset</button>
+            </div>
+            <div class="blend-bridge" aria-hidden="true">
+              <div class="bridge-track"><div class="bridge-fill"></div></div>
+              <p class="bridge-label">Blending Bridge — moves left to right</p>
+            </div>
+            <div class="sound-blocks" role="group" aria-label="Sounds in ring">
+              <span class="sound-block square" title="r — consonant">r</span>
+              <span class="sound-block circle" title="i — vowel">i</span>
+              <span class="sound-block bar" title="ng — chunk that stays together">ng</span>
+            </div>
+            <p><span class="target-chip" hidden>ring</span></p>
+            <p class="done-check"><span class="check-box" aria-hidden="true"></span> I can read <strong>&nbsp;ring.</strong></p>
+            <div class="legend-strip" aria-label="Shape legend">
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Square = consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Circle = vowel</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Bar = chunk</span>
+              <span class="legend-item"><span class="shape swatches" aria-hidden="true"></span> Yellow = target word</span>
+            </div>
+          </div>
+          <div class="teacher-strip"><span>Skill: -ing word family</span><span>Pattern: -ing</span><span>Spacing: Roomy</span></div>
+          <p class="page-no">Demonstration — not a validated resource</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. THE PROBLEM -->
+  <section class="section" aria-labelledby="problem-heading">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>
+          <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The problem</p>
+          <h2 id="problem-heading">The same foundations shouldn&rsquo;t mean the same learning experience.</h2>
+        </div>
+        <div class="prose">
+          <p>Foundational reading instruction is systematic for a reason: sounds build into words, words build into stories. But the materials built around those foundations have often been rigid — the same vocabulary for every learner, the same presentation whatever the age, the same worksheet whatever the context.</p>
+          <p>When vocabulary has nothing to do with a learner&rsquo;s life, the words are harder to hold on to. When a teenager or an adult is handed materials made for a five-year-old, the message is that reading itself is childish. When a teacher cannot adapt a resource, the resource starts making the decisions instead of the teacher.</p>
+          <p>None of that is a failure of the foundations. It is a failure of the materials around them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. A DIFFERENT APPROACH -->
+  <section class="section" aria-labelledby="approach-heading">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>A different approach</p>
+      <h2 id="approach-heading">Sound &rarr; Word &rarr; Story</h2>
+      <p class="lede prose">One system, three stages. The scaffolding fades; the system does not. The same word travels the whole way — heard, built, read, then met again in a real sentence.</p>
+      <div class="tabs" role="tablist" aria-label="The three stages">
+        <button role="tab" id="tab-sound" aria-controls="stage-sound" aria-selected="true">1 — Sound</button>
+        <button role="tab" id="tab-word" aria-controls="stage-word" aria-selected="false" tabindex="-1">2 — Word</button>
+        <button role="tab" id="tab-story" aria-controls="stage-story" aria-selected="false" tabindex="-1">3 — Story</button>
+      </div>
+      <div role="tabpanel" id="stage-sound" aria-labelledby="tab-sound">
+        <div class="ws-page profile-explore">
+          <div class="header-bar"><p class="ws-title">Sound — hear and say each sound</p><span class="stage-tag">Sound</span></div>
+          <div class="ws-inner">
+            <p class="ws-instruction">Tap each sound. Say it out loud.</p>
+            <div class="sound-blocks" role="group" aria-label="Sounds in ring">
+              <span class="sound-block square">r</span>
+              <span class="sound-block circle">i</span>
+              <span class="sound-block bar">ng</span>
+            </div>
+            <p>/r/ &nbsp;/i/ &nbsp;/ng/ — three sounds. The bar keeps <strong>ng</strong> together as one chunk.</p>
+            <div class="legend-strip" aria-label="Shape legend">
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Square = consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Circle = vowel</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Bar = chunk</span>
+            </div>
+          </div>
+          <div class="teacher-strip"><span>Stage 1 of 3</span><span>Pattern: -ing</span></div>
+        </div>
+      </div>
+      <div role="tabpanel" id="stage-word" aria-labelledby="tab-word" hidden>
+        <div class="ws-page profile-explore">
+          <div class="header-bar"><p class="ws-title">Word — build the sounds into a word and read it</p><span class="stage-tag">Word</span></div>
+          <div class="ws-inner">
+            <p class="ws-instruction">Join the blocks, left to right. Read the whole word.</p>
+            <p><span class="target-chip">ring</span></p>
+            <p>Practice words, same pattern: <strong>sing</strong> &nbsp;·&nbsp; <strong>king</strong> &nbsp;·&nbsp; <strong>wing</strong></p>
+            <p class="done-check"><span class="check-box" aria-hidden="true">✓</span> I can read <strong>&nbsp;ring.</strong></p>
+            <div class="legend-strip" aria-label="Shape legend">
+              <span class="legend-item"><span class="shape swatches" aria-hidden="true"></span> Yellow = target word</span>
+            </div>
+          </div>
+          <div class="teacher-strip"><span>Stage 2 of 3</span><span>Pattern: -ing</span><span>A word graduates after two correct reads on two different days.</span></div>
+        </div>
+      </div>
+      <div role="tabpanel" id="stage-story" aria-labelledby="tab-story" hidden>
+        <div class="ws-page profile-explore">
+          <div class="header-bar"><p class="ws-title">Story — the word in a real sentence</p><span class="stage-tag">Story</span></div>
+          <div class="ws-inner">
+            <div class="passage-card">
+              <p>The king wore a <mark>ring</mark>. The bell <mark>rang</mark>.</p>
+            </div>
+            <p class="muted">Demonstration sample. A word&rsquo;s first Story appearance keeps its yellow highlight; the second appearance is plain. That fade — block, then highlight, then plain — is the whole progression model.</p>
+            <div class="read-circles" aria-label="Repeated reading">
+              <span class="rc"><span class="rc-dot" aria-hidden="true"></span> Read 1</span>
+              <span class="rc"><span class="rc-dot" aria-hidden="true"></span> Read 2</span>
+              <span class="rc"><span class="rc-dot" aria-hidden="true"></span> Read 3</span>
+            </div>
+            <p class="done-check"><span class="check-box" aria-hidden="true"></span> I read it smooth.</p>
+          </div>
+          <div class="teacher-strip"><span>Stage 3 of 3</span><span>Pattern: -ang / -ing in connected text</span></div>
+        </div>
+      </div>
+      <p class="no-print-note" style="margin-top:16px">Demonstration using the reference placement (Year 1 → Unit 7 → Step 1 → Cycle A, patterns -ang and -ing). <a href="system.html">See the full learning system</a>.</p>
+    </div>
+  </section>
+
+  <!-- 4. FOUR PRESENTATION EXPERIENCES -->
+  <section class="section" aria-labelledby="profiles-heading">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Presentation profiles</p>
+      <h2 id="profiles-heading">Four presentations. One instructional objective.</h2>
+      <p class="lede prose">The same skill — reading -ing words — presented four ways. Profiles change how a resource looks and feels. They never change what is being taught, and they are not reading levels.</p>
+      <div class="profile-switcher" id="home-profiles" role="group" aria-label="Choose a presentation profile">
+        <button type="button" data-profile="discover" aria-pressed="false"><span class="swatch sq" aria-hidden="true"></span>Discover — Early years</button>
+        <button type="button" data-profile="explore" aria-pressed="true"><span class="swatch ci" aria-hidden="true"></span>Explore — Elementary</button>
+        <button type="button" data-profile="connect" aria-pressed="false"><span class="swatch tr" aria-hidden="true"></span>Connect — Adolescent</button>
+        <button type="button" data-profile="apply" aria-pressed="false"><span class="swatch ba" aria-hidden="true"></span>Apply — Adult</button>
+      </div>
+      <div class="grid-2">
+        <div id="home-profile-desc"></div>
+        <div class="ws-page profile-explore" id="home-profile-preview">
+          <div class="header-bar"><p class="ws-title">Ring</p><span class="stage-tag">Sound • Word</span></div>
+          <div class="ws-inner">
+            <p class="ws-instruction">Tap each sound. Build the word. Read it.</p>
+            <div class="sound-blocks" role="group" aria-label="Sounds in ring">
+              <span class="sound-block square">r</span>
+              <span class="sound-block circle">i</span>
+              <span class="sound-block bar">ng</span>
+            </div>
+            <p><span class="target-chip">ring</span></p>
+            <p>Practice: <strong>sing</strong> · <strong>king</strong> · <strong>wing</strong></p>
+            <div class="legend-strip" aria-label="Shape legend">
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Square = consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Circle = vowel</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Bar = chunk</span>
+            </div>
+          </div>
+          <div class="teacher-strip"><span>Skill: -ing word family</span><span>Profile: presentation only</span></div>
+        </div>
+      </div>
+      <p style="margin-top:20px"><a class="btn" href="profiles.html">Compare all four profiles</a></p>
+    </div>
+  </section>
+
+  <!-- 5. BUILT FOR EDUCATORS -->
+  <section class="section" aria-labelledby="educators-heading">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>
+          <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Built for educators</p>
+          <h2 id="educators-heading">Professional freedom. Instructional confidence.</h2>
+          <p class="prose">SWS is built for the teacher in the room — not for the screen. The system holds the instructional requirements steady so the educator can make the professional decisions: which words matter to these learners, how a resource should look, what support is needed today.</p>
+        </div>
+        <ul class="kicker-list">
+          <li><strong>Clear instructional guidance.</strong> Every resource carries its teaching steps, not just its content.</li>
+          <li><strong>Adaptable resources.</strong> Vocabulary, context, and presentation change; the pattern being taught does not.</li>
+          <li><strong>Meaningful vocabulary selection.</strong> Words chosen for the learners in front of you, not a generic list.</li>
+          <li><strong>Accessible presentation options.</strong> Text size, density, color, and response methods adjust without changing the teaching.</li>
+          <li><strong>Intentional assessment.</strong> Observations and checks that inform the next teaching move.</li>
+          <li><strong>Intelligent instructional guardrails.</strong> Creativity inside a structure that protects the teaching.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. EXPLORE THE ECOSYSTEM -->
+  <section class="section" aria-labelledby="ecosystem-heading">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>One ecosystem</p>
+      <h2 id="ecosystem-heading">Explore the ecosystem</h2>
+      <p class="lede prose">Five connected areas of one system — not five separate products.</p>
+      <div class="grid-2">
+        <div class="card card-yellow" style="grid-column: 1 / -1;">
+          <p class="eyebrow">SWS Learn</p>
+          <h3>Instructional curriculum, activities, and resource exploration</h3>
+          <p>The teaching itself: the pathway from sound to story, organized by unit, step, and learning cycle. The reference curriculum is in pre-pilot preparation.</p>
+          <p><a href="system.html">See the learning system →</a></p>
+        </div>
+        <div class="card">
+          <p class="eyebrow">SWS Studio <span class="demo-tag">Prototype</span></p>
+          <h3>Educator resource personalization and instructional planning</h3>
+          <p>Configure a resource — placement, profile, interests, supports, print format — and watch a live preview update. A working demonstration, not a finished tool.</p>
+          <p><a href="studio.html">Open the Studio demo →</a></p>
+        </div>
+        <div class="card">
+          <p class="eyebrow">SWS Measure <span class="demo-tag">Prototype</span></p>
+          <h3>Assessment, observation, and progress monitoring</h3>
+          <p>Daily observations, checks, and working calculators that support instructional decisions. Demonstration data only; nothing is stored.</p>
+          <p><a href="measure.html">Try the Measure demo →</a></p>
+        </div>
+        <div class="card card-cream">
+          <p class="eyebrow">SWS Library</p>
+          <h3>Reusable resources, sound cards, and teaching tools</h3>
+          <p>Searchable sample resources — Sound &amp; Word pages, Story pages, sound cards, teach cards — free to preview and print.</p>
+          <p><a href="resources.html">Browse the library →</a></p>
+        </div>
+        <div class="card card-cream">
+          <p class="eyebrow">SWS Lab</p>
+          <h3>Research, development, and classroom validation</h3>
+          <p>The honest record: what is built, what is planned, and what still needs proving. No findings are claimed before they exist.</p>
+          <p><a href="lab.html">See the roadmap →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BEYOND THE SCREEN -->
+  <section class="section" aria-labelledby="beyond-heading">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Beyond the screen</p>
+      <h2 id="beyond-heading">Built for the room, not just the browser.</h2>
+      <p class="lede prose">SWS supports physical learning first. The website is a workshop for making things — the teaching happens with people, paper, and hands.</p>
+      <div class="grid-2">
+        <div class="card card-flat">
+          <h3>Printable learning resources</h3>
+          <p>Sound &amp; Word pages, Story pages, and teach cards designed to be printed, cut, and used — with a 60-second quality check before anything goes to paper.</p>
+        </div>
+        <div class="card card-flat">
+          <h3>Sound cards &amp; word-building manipulatives</h3>
+          <p>Blocks you can hold: squares, circles, triangles, and bars that make sounds visible and movable before they are read on a page.</p>
+        </div>
+        <div class="card card-flat">
+          <h3>Teacher-led instruction</h3>
+          <p>Direct teaching, guided practice, and real conversation. Technology prepares the resource; the teacher does the teaching.</p>
+        </div>
+        <div class="card card-flat">
+          <h3>Collaborative &amp; physical classroom experiences</h3>
+          <p>Activities built for pairs, small groups, and whole-class work — plus accessible communication options for every learner.</p>
+        </div>
+      </div>
+      <p class="no-print-note" style="margin-top:20px">Photography of real classroom materials will be added during the pilot, once real classrooms are using the system. Nothing here is staged stock imagery pretending to be a classroom.</p>
+    </div>
+  </section>
+
+  <!-- 8. DEVELOPMENT AND VALIDATION -->
+  <section class="section" aria-labelledby="dev-heading">
+    <div class="wrap">
+      <div class="callout callout-cream">
+        <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Development &amp; validation</p>
+        <h2 id="dev-heading">In development. Being prepared, not yet proven.</h2>
+        <p>SWS is currently in development and preparing for educator and classroom validation. The brand system is locked at v1.1. The reference curriculum is being prepared. No classroom validation has been completed, and no outcomes have been measured — so none are claimed here.</p>
+        <p>What happens next is educator review, pre-pilot classroom try-outs, and honest revision based on what actually happens in rooms with real learners.</p>
+        <div class="btn-row">
+          <a class="btn" href="lab.html">See the roadmap</a>
+          <a class="btn btn-accent" href="community.html">Join the development community</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FINAL CTA -->
+  <section class="section" aria-labelledby="cta-heading">
+    <div class="wrap center">
+      <h2 id="cta-heading">Make learning meaningful.</h2>
+      <p class="prose" style="margin-left:auto;margin-right:auto">The foundations stay. What changes is everything around them — the words, the presentation, the support — until the learning fits the learner.</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-accent" href="system.html">Explore the learning system</a>
+        <a class="btn" href="community.html">Join the development community</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="honest-note">
+      <strong>Honest status.</strong> Sound, Word, Story is in development and preparing for educator and classroom validation. It is not empirically validated, commercially established, widely adopted, or proven to improve outcomes. Tools on this site are prototypes or demonstrations unless labeled otherwise. No testimonials, research findings, partnerships, or student data are presented anywhere on this site, because none have been established yet.
+    </div>
+    <div class="foot-grid">
+      <div>
+        <h2>Sound, Word, Story</h2>
+        <p>The foundations stay. The learning evolves.</p>
+        <p>An adaptable literacy ecosystem for meaningful foundational reading instruction — teacher-led, universally designed, built for every age and ability.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="approach.html">The SWS Approach</a></li>
+          <li><a href="system.html">The Learning System</a></li>
+          <li><a href="profiles.html">Presentation Profiles</a></li>
+          <li><a href="resources.html">Explore Resources</a></li>
+          <li><a href="lab.html">Research &amp; Development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Educator workspace</h3>
+        <ul>
+          <li><a href="studio.html">SWS Studio <span class="demo-tag">Prototype</span></a></li>
+          <li><a href="measure.html">SWS Measure <span class="demo-tag">Prototype</span></a></li>
+          <li><a href="community.html">Educator Community</a></li>
+          <li><a href="about.html">About SWS</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">Design System v1.1. Fonts: Archivo Black, Lexend, Atkinson Hyperlegible. Colors and shapes follow the binding legend: blue square = consonant, pink circle = vowel, yellow triangle = tricky part, white bar = taught chunk, yellow highlight = target word only.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
