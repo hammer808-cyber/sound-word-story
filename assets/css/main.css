@@ -541,6 +541,31 @@ legend { font-weight: 800; padding: 0 8px; }
 .ws-page[data-color="ink-saving"] .header-bar { background: var(--white); }
 .ws-page[data-color="ink-saving"] .card, .ws-page[data-color="ink-saving"] .step-card { box-shadow: none; }
 
+/* Text-size steps for the Profiles preview (Presentation Standards §03):
+   default student text 18 pt; enlarge to 24 or 32 pt. The page grows
+   and reflows instead of shrinking anything. */
+.ws-page[data-text="18"] { font-size: 1.125rem; }
+.ws-page[data-text="24"] { font-size: 1.5rem; }
+.ws-page[data-text="24"] .sound-block { width: 72px; height: 72px; font-size: 2.1rem; }
+.ws-page[data-text="32"] { font-size: 2rem; }
+.ws-page[data-text="32"] .sound-block { width: 88px; height: 88px; font-size: 2.4rem; }
+
+/* Reduced density for the Profiles preview (tighter than Roomy). */
+.ws-page[data-density="reduced"] { --gap-block: 8px; }
+.ws-page[data-density="reduced"] .tile-grid { gap: 8px; }
+.ws-page[data-density="reduced"] .step-card { padding: 14px; margin: 12px 0; }
+
+/* Outline-only ink-saving color for the Profiles preview: fills come
+   out of the sound blocks and legend shapes, but the shapes themselves
+   (square, circle, bar, triangle) keep their meanings. */
+.ws-page[data-color="outline"] { background: var(--white); box-shadow: none; }
+.ws-page[data-color="outline"] .header-bar { background: var(--white); }
+.ws-page[data-color="outline"] .step-card { box-shadow: none; }
+.ws-page[data-color="outline"] .sound-block.square,
+.ws-page[data-color="outline"] .sound-block.circle { background: var(--white); }
+.ws-page[data-color="outline"] .shape.square,
+.ws-page[data-color="outline"] .shape.circle { background: var(--white); }
+
 /* ---------- Studio layout ---------- */
 .studio-grid { display: grid; grid-template-columns: 360px 1fr; gap: 28px; align-items: start; }
 .config-panel {

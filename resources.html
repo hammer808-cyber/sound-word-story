@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Explore Resources — Sound, Word, Story</title><meta name="description" content="Browse sample Sound, Word, Story resources: Sound &amp; Word pages, a Story page, sound cards, and a Teach Card. Public samples are free to preview and print; restricted educator materials are listed, not downloadable.">
+<title>Explore Resources — Sound, Word, Story</title><meta name="description" content="Browse the Sample Week Y1-U07-ST1-CY-A resources: fourteen printable student pages, three restricted teacher pages, and the full sample-week set. Public samples are free to preview and print; restricted educator materials are listed, not downloadable.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo-app-icon.png" type="image/png">
@@ -33,11 +33,18 @@
     <div class="wrap">
       <p class="eyebrow"><span class="tick"></span>Explore Resources</p>
       <h1>Sample library</h1>
-      <p class="lede">A small sample library, so you can see what a Sound, Word, Story page actually looks like before anything is final.</p>
+      <p class="lede">The full Sample Week &mdash; Year 1, Unit 7, Step 1, Cycle A: First Teach, -ang / -ing. Fourteen student pages across five sessions, plus the teacher pages and the full set, so you can see what a Sound, Word, Story week actually looks like before anything is final.</p>
       <div class="callout callout-cream">
         <p><span class="proto-tag">Prototype demonstration</span></p>
-        <p class="mb-0"><strong>Public sample resources are free to preview and print.</strong> Restricted educator materials — assessment packets, answer keys, internal production documents, and validation data — are listed below as restricted and are <strong>not downloadable</strong>. Only their categories are listed; their contents are not shown here.</p>
+        <p><strong>Public sample resources are free to preview and print.</strong> Restricted educator materials &mdash; the teacher pages &mdash; are listed below as restricted and are <strong>not downloadable</strong>. Only their titles are listed; their contents are not shown here.</p>
+        <p><strong>Print controls are a prototype</strong> &mdash; physical print and learner testing are outstanding.</p>
+        <p class="mb-0"><strong>File naming (Design and Scopes v5):</strong> files are named system-step-week-slot &mdash; for example <code>year1-unit07-week15-slot06-sort.pdf</code>.</p>
       </div>
+
+      <figure class="figure-img">
+        <img src="assets/img/tap-and-read-rc3.png" alt="Approved sample page: Tap and Read, Review RC3, ten words on word tiles with bridge arcs.">
+        <figcaption>Tap and Read, Review RC3 &mdash; the approved sample page.</figcaption>
+      </figure>
 
       <h2>Find a resource</h2>
       <form class="library-controls" id="library-controls" action="#" onsubmit="return false;">
@@ -46,145 +53,249 @@
           <input type="text" id="library-search" name="search" placeholder="Search by title or description" autocomplete="off">
         </div>
         <div class="field">
-          <label for="filter-skill">Skill</label>
-          <select id="filter-skill" name="skill">
-            <option value="all">All skills</option>
-            <option value="ang">-ang</option>
-            <option value="ing">-ing</option>
-            <option value="ang-ing">-ang / -ing</option>
+          <label for="filter-session">Session</label>
+          <select id="filter-session" name="session">
+            <option value="all">All sessions</option>
+            <option value="1">Session 1</option>
+            <option value="2">Session 2</option>
+            <option value="3">Session 3</option>
+            <option value="4">Session 4</option>
+            <option value="5">Session 5</option>
           </select>
         </div>
         <div class="field">
-          <label for="filter-unit">Unit</label>
-          <select id="filter-unit" name="unit">
-            <option value="all">All units</option>
-            <option value="7">Unit 7</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="filter-step">Step</label>
-          <select id="filter-step" name="step">
-            <option value="all">All steps</option>
-            <option value="1">Step 1</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="filter-cycle">Cycle</label>
-          <select id="filter-cycle" name="cycle">
-            <option value="all">All cycles</option>
-            <option value="A">Cycle A</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="filter-type">Activity type</label>
+          <label for="filter-type">Slot / Activity type</label>
           <select id="filter-type" name="type">
             <option value="all">All activity types</option>
-            <option value="sound-word">Sound &amp; Word page</option>
-            <option value="story">Story page</option>
-            <option value="sound-cards">Sound Cards</option>
             <option value="teach-card">Teach Card</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="filter-profile">Presentation profile</label>
-          <select id="filter-profile" name="profile">
-            <option value="all">All profiles</option>
-            <option value="discover">Discover — Early years</option>
-            <option value="explore">Explore — Elementary</option>
-            <option value="connect">Connect — Adolescent</option>
-            <option value="apply">Apply — Adult</option>
+            <option value="tap-and-read">Tap and Read</option>
+            <option value="write-the-sounds">Write the Sounds</option>
+            <option value="read-it-twice">Read It Twice</option>
+            <option value="trick-words">Trick Words</option>
+            <option value="sort">Word Sort</option>
+            <option value="encoding">Encoding (Finish the Word)</option>
+            <option value="dictation">Dictation</option>
+            <option value="fluency-sentences">Fluency Sentences</option>
+            <option value="fluency-passage">Fluency Passage</option>
+            <option value="comprehension">Comprehension</option>
+            <option value="friday-words">Friday Words</option>
+            <option value="friday-passage">Friday Passage</option>
+            <option value="brain-break">Brain Break</option>
+            <option value="teacher-page">Teacher page</option>
+            <option value="full-set">Full sample-week set</option>
           </select>
         </div>
         <div class="field">
           <label for="filter-format">Format</label>
           <select id="filter-format" name="format">
             <option value="all">All formats</option>
-            <option value="printable">Printable page</option>
+            <option value="printable">Printable HTML</option>
+            <option value="restricted">Educator material &mdash; restricted</option>
           </select>
         </div>
       </form>
-      <p id="result-count" aria-live="polite">Showing 8 resources.</p>
+      <p id="result-count" aria-live="polite">Showing 18 resources.</p>
 
       <div class="resource-list" id="resource-list">
-        <article class="card resource-card" data-skill="ing" data-unit="7" data-step="1" data-cycle="A" data-type="sound-word" data-profile="discover explore" data-format="printable">
-          <h3>Sound &amp; Word sample — “ring” (-ing)</h3>
-          <p class="meta"><strong>Sound &amp; Word page</strong> · Skill -ing · Unit 7 · Step 1 · Cycle A · Discover / Explore · Printable page</p>
-          <p>A one-word Sound &amp; Word page for the target word “ring”: Sound It, Build the Word, Read the Word, with practice words sing, king, and wing.</p>
-          <span class="tag-chip">Demonstration sample</span>
+        <article class="card resource-card" data-session="1" data-type="teach-card" data-format="printable">
+          <h3>Teach Card &mdash; -ang and -ing</h3>
+          <p class="meta"><strong>Teach Card</strong> &middot; Session 1 &middot; Slots SL00&ndash;SL01 &middot; Printable HTML &middot; Public sample</p>
+          <p>Say the chunks -ang and -ing, build bang, sing, hang, and ring, and read the target words. Warm-up deck: sh, ch, th, ck, am, an.</p>
+          <span class="tag-chip">Public sample</span>
           <div class="spacer"></div>
           <div class="btn-row">
-            <a class="btn btn-small" href="printable/ring-sound-word.html">Preview</a>
-            <a class="btn btn-small btn-accent" href="printable/ring-sound-word.html">Print / Download</a>
+            <a class="btn btn-small" href="printable/teach-card.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/teach-card.html">Print</a>
           </div>
         </article>
 
-        <article class="card resource-card" data-skill="ang" data-unit="7" data-step="1" data-cycle="A" data-type="sound-word" data-profile="discover explore" data-format="printable">
-          <h3>Sound &amp; Word sample — “sang” (-ang)</h3>
-          <p class="meta"><strong>Sound &amp; Word page</strong> · Skill -ang · Unit 7 · Step 1 · Cycle A · Discover / Explore · Printable page</p>
-          <p>A one-word Sound &amp; Word page for the target word “sang”: Sound It, Build the Word, Read the Word, with practice words bang, rang, and hang.</p>
-          <span class="tag-chip">Demonstration sample</span>
+        <article class="card resource-card" data-session="1" data-type="tap-and-read" data-format="printable">
+          <h3>Tap and Read &mdash; 10 words</h3>
+          <p class="meta"><strong>Tap and Read</strong> &middot; Session 1 &middot; Slot SL02 &middot; Printable HTML &middot; Public sample</p>
+          <p>Ten words on word tiles &mdash; bang, sang, hang, ring, sing, king, ran, had, tap, Dan. Tap each sound, follow the bridge, read the word.</p>
+          <span class="tag-chip">Public sample</span>
           <div class="spacer"></div>
           <div class="btn-row">
-            <a class="btn btn-small" href="printable/sang-sound-word.html">Preview</a>
-            <a class="btn btn-small btn-accent" href="printable/sang-sound-word.html">Print / Download</a>
+            <a class="btn btn-small" href="printable/tap-and-read.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/tap-and-read.html">Print</a>
           </div>
         </article>
 
-        <article class="card resource-card" data-skill="ang-ing" data-unit="7" data-step="1" data-cycle="A" data-type="story" data-profile="explore connect" data-format="printable">
-          <h3>Story sample — “The King and the Bell” (-ang/-ing passage)</h3>
-          <p class="meta"><strong>Story page</strong> · Skill -ang/-ing · Unit 7 · Step 1 · Cycle A · Explore / Connect · Printable page</p>
-          <p>A short demonstration Story passage carrying the -ang and -ing words into connected text, with Read 1/2/3 circles and an end check.</p>
-          <span class="tag-chip">Demonstration sample</span>
+        <article class="card resource-card" data-session="1" data-type="write-the-sounds" data-format="printable">
+          <h3>Write the Sounds &mdash; guided</h3>
+          <p class="meta"><strong>Write the Sounds</strong> &middot; Session 1 &middot; Slot SL03 &middot; Printable HTML &middot; Public sample</p>
+          <p>The same ten words, guided: the word is printed above, the learner writes each sound in its box. Not scored as spelling.</p>
+          <span class="tag-chip">Public sample</span>
           <div class="spacer"></div>
           <div class="btn-row">
-            <a class="btn btn-small" href="printable/story-ring.html">Preview</a>
-            <a class="btn btn-small btn-accent" href="printable/story-ring.html">Print / Download</a>
+            <a class="btn btn-small" href="printable/write-the-sounds.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/write-the-sounds.html">Print</a>
           </div>
         </article>
 
-        <article class="card resource-card" data-skill="ang-ing" data-unit="7" data-step="1" data-cycle="A" data-type="sound-cards" data-profile="discover explore connect apply" data-format="printable">
-          <h3>Sound Cards sample — -ang/-ing sound cards</h3>
-          <p class="meta"><strong>Sound Cards</strong> · Skill -ang/-ing · Unit 7 · Step 1 · Cycle A · All profiles · Printable page</p>
-          <p>Printable sound cards for r, i, ng, s, and a, plus word cards for “ring” and “sang”. Print on card and cut along the lines.</p>
-          <span class="tag-chip">Demonstration sample</span>
+        <article class="card resource-card" data-session="2" data-type="read-it-twice" data-format="printable">
+          <h3>Read It Twice, Write It Once</h3>
+          <p class="meta"><strong>Read It Twice</strong> &middot; Session 2 &middot; Slot SL04 &middot; Printable HTML &middot; Public sample</p>
+          <p>Three sentences &mdash; read each twice, write it once. The king can sing. Dan sang and sang. Hang the ring on the wall.</p>
+          <span class="tag-chip">Public sample</span>
           <div class="spacer"></div>
           <div class="btn-row">
-            <a class="btn btn-small" href="printable/sound-cards.html">Preview</a>
-            <a class="btn btn-small btn-accent" href="printable/sound-cards.html">Print / Download</a>
+            <a class="btn btn-small" href="printable/read-it-twice.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/read-it-twice.html">Print</a>
           </div>
         </article>
 
-        <article class="card resource-card" data-skill="ing" data-unit="7" data-step="1" data-cycle="A" data-type="teach-card" data-profile="discover explore connect apply" data-format="printable">
-          <h3>Teach Card sample — “ring” (-ing)</h3>
-          <p class="meta"><strong>Teach Card</strong> · Skill -ing · Unit 7 · Step 1 · Cycle A · All profiles · Printable page</p>
-          <p>A teacher-facing card for “ring”: pattern, sounds, steps, and what to watch for, tied to the Sound &amp; Word page.</p>
-          <span class="tag-chip">Demonstration sample</span>
+        <article class="card resource-card" data-session="2" data-type="trick-words" data-format="printable">
+          <h3>Trick Words &mdash; said, they, was</h3>
+          <p class="meta"><strong>Trick Words</strong> &middot; Session 2 &middot; Slot SL05 &middot; Printable HTML &middot; Public sample</p>
+          <p>Some words do not say what they look like. Learn them by heart: said, they, was &mdash; the triangle is the tricky part.</p>
+          <span class="tag-chip">Public sample</span>
           <div class="spacer"></div>
           <div class="btn-row">
-            <a class="btn btn-small" href="printable/teach-card-ring.html">Preview</a>
-            <a class="btn btn-small btn-accent" href="printable/teach-card-ring.html">Print / Download</a>
+            <a class="btn btn-small" href="printable/trick-words.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/trick-words.html">Print</a>
           </div>
         </article>
 
-        <article class="card resource-card" data-skill="ang-ing" data-unit="7" data-step="1" data-cycle="A" data-type="assessment" data-profile="all" data-format="restricted">
-          <h3>Independent Check — Unit 7 (assessment packet)</h3>
-          <p class="meta"><strong>Assessment packet</strong> · Unit 7 · Step 1 · Cycle A</p>
-          <p>Restricted — educator pilot only. This assessment packet is not downloadable and its contents are not shown here.</p>
-          <span class="tag-chip restricted">Restricted — educator pilot only</span>
+        <article class="card resource-card" data-session="2" data-type="sort" data-format="printable">
+          <h3>Word Sort &mdash; -ang, -ing, no welded sound</h3>
+          <p class="meta"><strong>Word Sort</strong> &middot; Session 2 &middot; Slot SL06 &middot; Printable HTML &middot; Public sample</p>
+          <p>Sort twelve words into -ang, -ing, and no welded sound, four words in each column. Includes the two-minute Brain Break.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/sort.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/sort.html">Print</a>
+          </div>
         </article>
 
-        <article class="card resource-card" data-skill="ang-ing" data-unit="7" data-step="1" data-cycle="A" data-type="answer-key" data-profile="all" data-format="restricted">
-          <h3>Answer key — Unit 7 Step 1</h3>
-          <p class="meta"><strong>Answer key</strong> · Unit 7 · Step 1 · Cycle A</p>
-          <p>Restricted — educator pilot only. This answer key is not downloadable and its contents are not shown here.</p>
-          <span class="tag-chip restricted">Restricted — educator pilot only</span>
+        <article class="card resource-card" data-session="3" data-type="encoding" data-format="printable">
+          <h3>Finish the Word &mdash; Encoding in Context</h3>
+          <p class="meta"><strong>Encoding</strong> &middot; Session 3 &middot; Slot SL07 &middot; Printable HTML &middot; Public sample</p>
+          <p>Finish the word in the sentence, eight tiles. Write the chunk. Answers are on the teacher page only, never on this page.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/encoding.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/encoding.html">Print</a>
+          </div>
         </article>
 
-        <article class="card resource-card" data-skill="ang-ing" data-unit="7" data-step="1" data-cycle="A" data-type="validation" data-profile="all" data-format="restricted">
-          <h3>Validation data — pre-pilot (unpublished)</h3>
-          <p class="meta"><strong>Validation data</strong> · Unit 7 · Step 1 · Cycle A</p>
-          <p>Restricted — educator pilot only. This validation data is unpublished, is not downloadable, and its contents are not shown here.</p>
-          <span class="tag-chip restricted">Restricted — educator pilot only</span>
+        <article class="card resource-card" data-session="3" data-type="dictation" data-format="printable">
+          <h3>Dictation &mdash; 8 words + 1 sentence</h3>
+          <p class="meta"><strong>Dictation</strong> &middot; Session 3 &middot; Slot SL08 &middot; Printable HTML &middot; Public sample</p>
+          <p>Listen. The teacher says each word two times. Eight numbered writing boxes and a sentence box. No word list on the student page.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/dictation.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/dictation.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="4" data-type="fluency-sentences" data-format="printable">
+          <h3>Fluency Sentences &mdash; 47 words</h3>
+          <p class="meta"><strong>Fluency Sentences</strong> &middot; Session 4 &middot; Slot SL09 &middot; Printable HTML &middot; Public sample</p>
+          <p>Six sentences, read three times each. Smooth, not fast. Words correct: ______ / 47.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/fluency-sentences.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/fluency-sentences.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="4" data-type="fluency-passage" data-format="printable">
+          <h3>Dan and the King &mdash; Fluency Passage</h3>
+          <p class="meta"><strong>Fluency Passage</strong> &middot; Session 4 &middot; Slot SL09 &middot; Printable HTML &middot; Public sample</p>
+          <p>The six fluency sentences as one passage, 47 words. Colour one circle each time you read it.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/fluency-passage.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/fluency-passage.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="4" data-type="comprehension" data-format="printable">
+          <h3>Tell the Story &mdash; Comprehension + Vocabulary</h3>
+          <p class="meta"><strong>Comprehension</strong> &middot; Session 4 &middot; Slot SL10 &middot; Printable HTML &middot; Public sample</p>
+          <p>Tell what happened, in order: First, Next, Last. Answer out loud. New word: sang, the past of sing.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/comprehension.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/comprehension.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="5" data-type="friday-words" data-format="printable">
+          <h3>Friday Measure &mdash; Words</h3>
+          <p class="meta"><strong>Friday Measure</strong> &middot; Session 5 &middot; Slot SL11 &middot; Printable HTML &middot; Public sample</p>
+          <p>Cold words: ten words, Got it or Help. Then Fix the Sentence &mdash; each sentence has 2 mistakes.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/friday-words.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/friday-words.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="5" data-type="friday-passage" data-format="printable">
+          <h3>Friday Measure &mdash; Passage</h3>
+          <p class="meta"><strong>Friday Measure</strong> &middot; Session 5 &middot; Slot SL11 &middot; Printable HTML &middot; Public sample</p>
+          <p>Cold passage, 35 words, timed for one minute. Words correct, errors, time, WCPM, accuracy, prompts, and comprehension / 2.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/friday-passage.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/friday-passage.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="5" data-type="brain-break" data-format="printable">
+          <h3>Shake It Out &mdash; Brain Break</h3>
+          <p class="meta"><strong>Brain Break</strong> &middot; Session 5 &middot; Slot SL12 &middot; Printable HTML &middot; Public sample</p>
+          <p>The work is done. Three minutes, then you are finished. Stand up, jump, clap for -ang, stomp for -ing, sit down.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/brain-break.html">Preview</a>
+            <a class="btn btn-small btn-accent" href="printable/brain-break.html">Print</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-session="1 2 3 4 5" data-type="teacher-page" data-format="restricted">
+          <h3>Teacher: Session Map</h3>
+          <p class="meta"><strong>Teacher page</strong> &middot; Sessions 1&ndash;5 &middot; Educator material &mdash; restricted</p>
+          <p>Restricted &mdash; educator material. This teacher page is not downloadable and its contents are not shown here.</p>
+          <span class="tag-chip restricted">Educator material &mdash; restricted, no download</span>
+        </article>
+
+        <article class="card resource-card" data-session="1 2 3 4 5" data-type="teacher-page" data-format="restricted">
+          <h3>Teacher: Scripts and Answers</h3>
+          <p class="meta"><strong>Teacher page</strong> &middot; Sessions 1&ndash;5 &middot; Educator material &mdash; restricted</p>
+          <p>Restricted &mdash; educator material. This teacher page is not downloadable and its contents are not shown here.</p>
+          <span class="tag-chip restricted">Educator material &mdash; restricted, no download</span>
+        </article>
+
+        <article class="card resource-card" data-session="1 2 3 4 5" data-type="teacher-page" data-format="restricted">
+          <h3>Teacher: Weekly Tracker</h3>
+          <p class="meta"><strong>Teacher page</strong> &middot; Sessions 1&ndash;5 &middot; Educator material &mdash; restricted</p>
+          <p>Restricted &mdash; educator material. This teacher page is not downloadable and its contents are not shown here.</p>
+          <span class="tag-chip restricted">Educator material &mdash; restricted, no download</span>
+        </article>
+
+        <article class="card resource-card" data-session="1 2 3 4 5" data-type="full-set" data-format="printable">
+          <h3>Sample Week &mdash; Year 1, Unit 7, Step 1, Cycle A (full set)</h3>
+          <p class="meta"><strong>Full sample-week set</strong> &middot; Sessions 1&ndash;5 &middot; 14 student pages &middot; Printable HTML &middot; Public sample</p>
+          <p>All fourteen student pages of the sample week, in session order, starting at the Teach Card (Session 1). -ang / -ing, Cycle A: First Teach.</p>
+          <span class="tag-chip">Public sample</span>
+          <div class="spacer"></div>
+          <div class="btn-row">
+            <a class="btn btn-small" href="printable/teach-card.html">Preview the set (starts at Teach Card)</a>
+            <a class="btn btn-small btn-accent" href="printable/teach-card.html">Print</a>
+          </div>
         </article>
       </div>
       <p id="empty-state" class="callout" hidden>No resources match. Try clearing the search or choosing different filters.</p>

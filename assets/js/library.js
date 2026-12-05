@@ -1,4 +1,6 @@
 /* Sound, Word, Story — sample library filtering.
+   Filters the Sample Week Y1-U07-ST1-CY-A library: search text,
+   Session (1-5), Slot / Activity type, and Format.
    Client-side only. No frameworks. No tracking.
    Nothing here sends data anywhere. */
 
@@ -13,12 +15,8 @@
   );
 
   var FILTERS = [
-    { id: "filter-skill", attr: "skill" },
-    { id: "filter-unit", attr: "unit" },
-    { id: "filter-step", attr: "step" },
-    { id: "filter-cycle", attr: "cycle" },
+    { id: "filter-session", attr: "session" },
     { id: "filter-type", attr: "type" },
-    { id: "filter-profile", attr: "profile" },
     { id: "filter-format", attr: "format" }
   ];
 
