@@ -50,51 +50,79 @@
           <a class="btn btn-accent" href="approach.html">Explore the approach</a>
           <a class="btn" href="studio.html">Experience SWS Studio</a>
         </div>
-        <p class="no-print-note"><span class="demo-tag">Interactive demo</span><br>Try the word builder on the right. It uses the reference placement: Year 1 → Unit 7 → Step 1 → Cycle A, pattern -ing.</p>
+        <p class="no-print-note"><span class="demo-tag">Interactive demo</span><br>Try the Teach Card on the right. It uses the reference placement: Year 1 → Unit 7 → Step 1 → Cycle A, patterns -ang and -ing.</p>
       </div>
       <div class="hero-demo">
         <div class="bridge-motif" aria-hidden="true">
-          <svg viewBox="0 0 560 120" role="presentation">
-            <path d="M10 108 Q280 -20 550 108" fill="none" stroke="#111111" stroke-width="5"/>
-            <path d="M10 108 Q280 10 550 108" fill="none" stroke="#111111" stroke-width="2.5"/>
-            <rect x="60" y="72" width="34" height="34" fill="#4D96FF" stroke="#111111" stroke-width="2.5"/>
-            <circle cx="190" cy="90" r="19" fill="#FF6B9D" stroke="#111111" stroke-width="2.5"/>
-            <polygon points="300,106 322,64 344,106" fill="#FFD93D" stroke="#111111" stroke-width="2.5"/>
-            <rect x="420" y="76" width="64" height="30" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
-          </svg>
+          <img src="assets/img/logo-bridge.png" alt="" width="529" height="349">
         </div>
         <div class="ws-page profile-explore" id="hero-builder">
           <div class="header-bar">
-            <p class="ws-title">Ring</p>
+            <p class="ws-title">Teach — -ang and -ing</p>
             <span class="stage-tag">Sound • Word</span>
           </div>
           <div class="ws-inner">
-            <p class="ws-instruction">Tap each sound. Build the word. Read it.</p>
-            <div class="btn-row no-print" role="group" aria-label="Word builder steps">
+            <p class="ws-instruction">Say the sound. Build the word. Read it.</p>
+            <div class="btn-row no-print" role="group" aria-label="Choose a pattern">
+              <button class="btn btn-small btn-accent" type="button" data-pattern="ang" aria-pressed="true">-ang — bang</button>
+              <button class="btn btn-small" type="button" data-pattern="ing" aria-pressed="false">-ing — sing</button>
+            </div>
+            <div class="btn-row no-print" role="group" aria-label="Teach card steps">
               <button class="btn btn-small" type="button" data-build-step="sound" aria-pressed="false">1 — Sound it</button>
               <button class="btn btn-small" type="button" data-build-step="build" aria-pressed="false">2 — Build it</button>
               <button class="btn btn-small btn-accent" type="button" data-build-step="read" aria-pressed="false">3 — Read it</button>
               <button class="btn btn-small" type="button" data-build-reset>Reset</button>
             </div>
-            <div class="blend-bridge" aria-hidden="true">
-              <div class="bridge-track"><div class="bridge-fill"></div></div>
-              <p class="bridge-label">Blending Bridge — moves left to right</p>
+            <div data-pattern-panel="ang">
+              <div class="teach-sound" hidden>
+                <p><span class="sound-block bar">ang</span></p>
+                <p><strong>-ang says /ang/.</strong> Ang is a chunk — it stays together.</p>
+              </div>
+              <div class="teach-build" hidden>
+                <div class="blend-bridge" aria-hidden="true">
+                  <svg class="bridge-arc" viewBox="0 0 460 46" role="presentation"><path class="bridge-path" pathLength="100" d="M12 40 Q230 0 440 36"/><polygon class="bridge-head" points="440,36 423,40 425,26"/></svg>
+                  <p class="bridge-label">Blending Bridge — moves left to right</p>
+                </div>
+                <div class="sound-blocks" role="group" aria-label="Sounds in bang">
+                  <span class="sound-block square" title="b — consonant">b</span>
+                  <span class="sound-block bar" title="ang — chunk that stays together">ang</span>
+                </div>
+                <p>Say it with me: <strong>b — ang — bang.</strong></p>
+              </div>
+              <div class="teach-read" hidden>
+                <p><span class="target-chip">bang</span></p>
+                <p class="done-check"><span class="check-box" aria-hidden="true"></span> I can read <strong>&nbsp;bang.</strong></p>
+              </div>
             </div>
-            <div class="sound-blocks" role="group" aria-label="Sounds in ring">
-              <span class="sound-block square" title="r — consonant">r</span>
-              <span class="sound-block circle" title="i — vowel">i</span>
-              <span class="sound-block bar" title="ng — chunk that stays together">ng</span>
+            <div data-pattern-panel="ing" hidden>
+              <div class="teach-sound" hidden>
+                <p><span class="sound-block bar">ing</span></p>
+                <p><strong>-ing says /ing/.</strong></p>
+              </div>
+              <div class="teach-build" hidden>
+                <div class="blend-bridge" aria-hidden="true">
+                  <svg class="bridge-arc" viewBox="0 0 460 46" role="presentation"><path class="bridge-path" pathLength="100" d="M12 40 Q230 0 440 36"/><polygon class="bridge-head" points="440,36 423,40 425,26"/></svg>
+                  <p class="bridge-label">Blending Bridge — moves left to right</p>
+                </div>
+                <div class="sound-blocks" role="group" aria-label="Sounds in sing">
+                  <span class="sound-block square" title="s — consonant">s</span>
+                  <span class="sound-block bar" title="ing — chunk that stays together">ing</span>
+                </div>
+                <p>Say it with me: <strong>s — ing — sing.</strong></p>
+              </div>
+              <div class="teach-read" hidden>
+                <p><span class="target-chip">sing</span></p>
+                <p class="done-check"><span class="check-box" aria-hidden="true"></span> I can read <strong>&nbsp;sing.</strong></p>
+              </div>
             </div>
-            <p><span class="target-chip" hidden>ring</span></p>
-            <p class="done-check"><span class="check-box" aria-hidden="true"></span> I can read <strong>&nbsp;ring.</strong></p>
             <div class="legend-strip" aria-label="Shape legend">
-              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Square = consonant</span>
-              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Circle = vowel</span>
-              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Bar = chunk</span>
-              <span class="legend-item"><span class="shape swatches" aria-hidden="true"></span> Yellow = target word</span>
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Vowel</span>
+              <span class="legend-item"><span class="shape triangle" aria-hidden="true"></span> Tricky part</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Chunk</span>
             </div>
           </div>
-          <div class="teacher-strip"><span>Skill: -ing word family</span><span>Pattern: -ing</span><span>Spacing: Roomy</span></div>
+          <div class="teacher-strip"><span>SWS-Y1-U07-ST1-CY-A-SE1-SL01</span><span>Teach Card, -ang / -ing</span><span>Spacing: Roomy</span></div>
           <p class="page-no">Demonstration — not a validated resource</p>
         </div>
       </div>
@@ -133,20 +161,27 @@
         <div class="ws-page profile-explore">
           <div class="header-bar"><p class="ws-title">Sound — hear and say each sound</p><span class="stage-tag">Sound</span></div>
           <div class="ws-inner">
-            <p class="ws-instruction">Tap each sound. Say it out loud.</p>
-            <div class="sound-blocks" role="group" aria-label="Sounds in ring">
-              <span class="sound-block square">r</span>
-              <span class="sound-block circle">i</span>
-              <span class="sound-block bar">ng</span>
+            <p class="ws-instruction">Say each sound. Point to each block.</p>
+            <p>Warm-up — sounds that stay together:</p>
+            <div class="sound-blocks" role="group" aria-label="Warm-up chunks">
+              <span class="sound-block bar">sh</span>
+              <span class="sound-block bar">ch</span>
+              <span class="sound-block bar">th</span>
+              <span class="sound-block bar">ck</span>
+              <span class="sound-block bar">am</span>
+              <span class="sound-block bar">an</span>
             </div>
-            <p>/r/ &nbsp;/i/ &nbsp;/ng/ — three sounds. The bar keeps <strong>ng</strong> together as one chunk.</p>
+            <p><span class="sound-block bar">ang</span> <strong>-ang says /ang/.</strong> Ang is a chunk — it stays together.</p>
+            <p><span class="sound-block bar">ing</span> <strong>-ing says /ing/.</strong></p>
+            <p>Two chunks. Each stays together on one bar. One bar, one chunk.</p>
             <div class="legend-strip" aria-label="Shape legend">
-              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Square = consonant</span>
-              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Circle = vowel</span>
-              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Bar = chunk</span>
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Vowel</span>
+              <span class="legend-item"><span class="shape triangle" aria-hidden="true"></span> Tricky part</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Chunk</span>
             </div>
           </div>
-          <div class="teacher-strip"><span>Stage 1 of 3</span><span>Pattern: -ing</span></div>
+          <div class="teacher-strip"><span>Stage 1 of 3</span><span>Pattern: -ang / -ing</span></div>
         </div>
       </div>
       <div role="tabpanel" id="stage-word" aria-labelledby="tab-word" hidden>
@@ -154,14 +189,30 @@
           <div class="header-bar"><p class="ws-title">Word — build the sounds into a word and read it</p><span class="stage-tag">Word</span></div>
           <div class="ws-inner">
             <p class="ws-instruction">Join the blocks, left to right. Read the whole word.</p>
-            <p><span class="target-chip">ring</span></p>
-            <p>Practice words, same pattern: <strong>sing</strong> &nbsp;·&nbsp; <strong>king</strong> &nbsp;·&nbsp; <strong>wing</strong></p>
-            <p class="done-check"><span class="check-box" aria-hidden="true">✓</span> I can read <strong>&nbsp;ring.</strong></p>
+            <div class="blend-bridge is-done" aria-hidden="true">
+              <svg class="bridge-arc" viewBox="0 0 460 46" role="presentation"><path class="bridge-path" pathLength="100" d="M12 40 Q230 0 440 36"/><polygon class="bridge-head" points="440,36 423,40 425,26"/></svg>
+              <p class="bridge-label">Blending Bridge — moves left to right</p>
+            </div>
+            <div class="sound-blocks" role="group" aria-label="Sounds in bang">
+              <span class="sound-block square">b</span>
+              <span class="sound-block bar">ang</span>
+            </div>
+            <p><span class="target-chip">bang</span></p>
+            <div class="sound-blocks" role="group" aria-label="Sounds in sing">
+              <span class="sound-block square">s</span>
+              <span class="sound-block bar">ing</span>
+            </div>
+            <p><span class="target-chip">sing</span></p>
+            <p>Practice words, same patterns: <strong>hang</strong> &nbsp;·&nbsp; <strong>ring</strong> &nbsp;·&nbsp; <strong>king</strong></p>
+            <p class="done-check"><span class="check-box" aria-hidden="true">✓</span> I can read <strong>&nbsp;bang and sing.</strong></p>
             <div class="legend-strip" aria-label="Shape legend">
-              <span class="legend-item"><span class="shape swatches" aria-hidden="true"></span> Yellow = target word</span>
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Vowel</span>
+              <span class="legend-item"><span class="shape triangle" aria-hidden="true"></span> Tricky part</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Chunk</span>
             </div>
           </div>
-          <div class="teacher-strip"><span>Stage 2 of 3</span><span>Pattern: -ing</span><span>A word graduates after two correct reads on two different days.</span></div>
+          <div class="teacher-strip"><span>Stage 2 of 3</span><span>Pattern: -ang / -ing</span><span>Words are checked cold on Friday — a practised read never moves a student on.</span></div>
         </div>
       </div>
       <div role="tabpanel" id="stage-story" aria-labelledby="tab-story" hidden>
@@ -169,17 +220,17 @@
           <div class="header-bar"><p class="ws-title">Story — the word in a real sentence</p><span class="stage-tag">Story</span></div>
           <div class="ws-inner">
             <div class="passage-card">
-              <p>The king wore a <mark>ring</mark>. The bell <mark>rang</mark>.</p>
+              <p>Dan can <mark>sing</mark>. The king can sing. Dan <mark>sang</mark> and sang. The king sang and sang. <mark>Ring</mark>, ring! The king has a ring. Dan has a ring. The ring is big. Hang the ring on the wall. Dan and the king sang and sang. Sing, sing, sing!</p>
             </div>
-            <p class="muted">Demonstration sample. A word&rsquo;s first Story appearance keeps its yellow highlight; the second appearance is plain. That fade — block, then highlight, then plain — is the whole progression model.</p>
+            <p class="muted">Demonstration sample — the fluency passage from the reference week (47 words). A word&rsquo;s first Story appearance keeps its yellow highlight; later appearances are plain. That fade — block, then highlight, then plain — is the whole progression model.</p>
             <div class="read-circles" aria-label="Repeated reading">
               <span class="rc"><span class="rc-dot" aria-hidden="true"></span> Read 1</span>
               <span class="rc"><span class="rc-dot" aria-hidden="true"></span> Read 2</span>
               <span class="rc"><span class="rc-dot" aria-hidden="true"></span> Read 3</span>
             </div>
-            <p class="done-check"><span class="check-box" aria-hidden="true"></span> I read it smooth.</p>
+            <p class="done-check"><span class="check-box" aria-hidden="true"></span> I read it smooth. I fixed a mistake myself. I can tell what happened.</p>
           </div>
-          <div class="teacher-strip"><span>Stage 3 of 3</span><span>Pattern: -ang / -ing in connected text</span></div>
+          <div class="teacher-strip"><span>Stage 3 of 3</span><span>Pattern: -ang / -ing in connected text</span><span>47 words</span></div>
         </div>
       </div>
       <p class="no-print-note" style="margin-top:16px">Demonstration using the reference placement (Year 1 → Unit 7 → Step 1 → Cycle A, patterns -ang and -ing). <a href="system.html">See the full learning system</a>.</p>
@@ -191,7 +242,7 @@
     <div class="wrap">
       <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Presentation profiles</p>
       <h2 id="profiles-heading">Four presentations. One instructional objective.</h2>
-      <p class="lede prose">The same skill — reading -ing words — presented four ways. Profiles change how a resource looks and feels. They never change what is being taught, and they are not reading levels.</p>
+      <p class="lede prose">The same skill — reading -ang and -ing words — presented four ways. Profiles change how a resource looks and feels. They never change what is being taught, and they are not reading levels. Profile names are proposed, not final.</p>
       <div class="profile-switcher" id="home-profiles" role="group" aria-label="Choose a presentation profile">
         <button type="button" data-profile="discover" aria-pressed="false"><span class="swatch sq" aria-hidden="true"></span>Discover — Early years</button>
         <button type="button" data-profile="explore" aria-pressed="true"><span class="swatch ci" aria-hidden="true"></span>Explore — Elementary</button>
@@ -201,23 +252,30 @@
       <div class="grid-2">
         <div id="home-profile-desc"></div>
         <div class="ws-page profile-explore" id="home-profile-preview">
-          <div class="header-bar"><p class="ws-title">Ring</p><span class="stage-tag">Sound • Word</span></div>
+          <div class="header-bar"><p class="ws-title">Tap and Read</p><span class="stage-tag">Sound • Word</span></div>
           <div class="ws-inner">
-            <p class="ws-instruction">Tap each sound. Build the word. Read it.</p>
-            <div class="sound-blocks" role="group" aria-label="Sounds in ring">
-              <span class="sound-block square">r</span>
-              <span class="sound-block circle">i</span>
-              <span class="sound-block bar">ng</span>
+            <p class="ws-instruction">Tap each part. Follow the bridge. Read the word.</p>
+            <div class="tile-grid" role="group" aria-label="Tap and Read — ten words">
+              <div class="word-tile"><span class="tile-no">1.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">b</span><span class="sound-block bar">ang</span></div></div>
+              <div class="word-tile"><span class="tile-no">2.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">s</span><span class="sound-block bar">ang</span></div></div>
+              <div class="word-tile"><span class="tile-no">3.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">h</span><span class="sound-block bar">ang</span></div></div>
+              <div class="word-tile"><span class="tile-no">4.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">r</span><span class="sound-block bar">ing</span></div></div>
+              <div class="word-tile"><span class="tile-no">5.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">s</span><span class="sound-block bar">ing</span></div></div>
+              <div class="word-tile"><span class="tile-no">6.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">k</span><span class="sound-block bar">ing</span></div></div>
+              <div class="word-tile"><span class="tile-no">7.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">r</span><span class="sound-block circle">a</span><span class="sound-block square">n</span></div></div>
+              <div class="word-tile"><span class="tile-no">8.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">h</span><span class="sound-block circle">a</span><span class="sound-block square">d</span></div></div>
+              <div class="word-tile"><span class="tile-no">9.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">t</span><span class="sound-block circle">a</span><span class="sound-block square">p</span></div></div>
+              <div class="word-tile"><span class="tile-no">10.</span><svg class="tile-bridge" viewBox="0 0 220 30" aria-hidden="true"><path d="M8 24 Q110 0 212 24"/><polygon class="bridge-head" points="212,24 201,27 204,15"/></svg><div class="tile-blocks"><span class="sound-block square">D</span><span class="sound-block bar">an</span></div></div>
             </div>
-            <p><span class="target-chip">ring</span></p>
-            <p>Practice: <strong>sing</strong> · <strong>king</strong> · <strong>wing</strong></p>
             <div class="legend-strip" aria-label="Shape legend">
-              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Square = consonant</span>
-              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Circle = vowel</span>
-              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Bar = chunk</span>
+              <span class="legend-item"><span class="shape square" aria-hidden="true"></span> Consonant</span>
+              <span class="legend-item"><span class="shape circle" aria-hidden="true"></span> Vowel</span>
+              <span class="legend-item"><span class="shape triangle" aria-hidden="true"></span> Tricky part</span>
+              <span class="legend-item"><span class="shape bar" aria-hidden="true"></span> Chunk</span>
             </div>
+            <p class="done-check"><span class="check-box" aria-hidden="true"></span> I can tap each sound and read the word.</p>
           </div>
-          <div class="teacher-strip"><span>Skill: -ing word family</span><span>Profile: presentation only</span></div>
+          <div class="teacher-strip"><span>SWS-Y1-U07-ST1-CY-A-SE1-SL02</span><span>Tap and Read, 10 words</span><span>Profile: presentation only</span></div>
         </div>
       </div>
       <p style="margin-top:20px"><a class="btn" href="profiles.html">Compare all four profiles</a></p>
@@ -255,7 +313,7 @@
         <div class="card card-yellow" style="grid-column: 1 / -1;">
           <p class="eyebrow">SWS Learn</p>
           <h3>Instructional curriculum, activities, and resource exploration</h3>
-          <p>The teaching itself: the pathway from sound to story, organized by unit, step, and learning cycle. The reference curriculum is in pre-pilot preparation.</p>
+          <p>The teaching itself: the pathway from sound to story, organized by unit, step, and learning cycle. The first sample week is built; the rest of the reference curriculum is in pre-pilot preparation.</p>
           <p><a href="system.html">See the learning system →</a></p>
         </div>
         <div class="card">
@@ -320,7 +378,7 @@
       <div class="callout callout-cream">
         <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Development &amp; validation</p>
         <h2 id="dev-heading">In development. Being prepared, not yet proven.</h2>
-        <p>SWS is currently in development and preparing for educator and classroom validation. The brand system is locked at v1.1. The reference curriculum is being prepared. No classroom validation has been completed, and no outcomes have been measured — so none are claimed here.</p>
+        <p>SWS is currently in development and preparing for educator and classroom validation. The design system is Design and Scopes v5 (December 2026) and the Master Logo Kit is v1.0. The first sample week — Year 1, Unit 7, Step 1, Cycle A — is built; the rest of the reference curriculum is being prepared. No classroom validation has been completed, and no outcomes have been measured — so none are claimed here.</p>
         <p>What happens next is educator review, pre-pilot classroom try-outs, and honest revision based on what actually happens in rooms with real learners.</p>
         <div class="btn-row">
           <a class="btn" href="lab.html">See the roadmap</a>

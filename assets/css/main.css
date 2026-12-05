@@ -480,6 +480,7 @@ legend { font-weight: 800; padding: 0 8px; }
 /* Bridge motif (decorative brand bridge) */
 .bridge-motif { display: block; margin: 8px 0 0; }
 .bridge-motif svg { display: block; width: 100%; height: auto; }
+.bridge-motif img { display: block; width: 100%; height: auto; }
 
 /* ---------- Pathway diagram (Learning System) ---------- */
 .pathway { display: flex; flex-direction: column; gap: 0; margin: 8px 0 24px; }
@@ -528,6 +529,9 @@ legend { font-weight: 800; padding: 0 8px; }
 /* Preview density / size / color modifiers (applied to .ws-page preview) */
 .ws-page[data-text="large"] { font-size: 1.15rem; }
 .ws-page[data-text="large"] .sound-block { width: 72px; height: 72px; font-size: 2.1rem; }
+.ws-page[data-text="xlarge"] { font-size: 1.3rem; }
+.ws-page[data-text="xlarge"] .sound-block { width: 80px; height: 80px; font-size: 2.6rem; }
+.ws-page[data-text="xlarge"] .sound-block.bar { width: 120px; }
 .ws-page[data-density="compact"] { --gap-block: 8px; }
 .ws-page[data-density="compact"] .step-card { padding: 14px; margin: 12px 0; }
 .ws-page[data-density="roomy"] { --gap-block: 20px; }
@@ -555,6 +559,17 @@ legend { font-weight: 800; padding: 0 8px; }
   margin-bottom: 16px;
 }
 .studio-preview .preview-bar .spacer { flex: 1; }
+
+/* Bridge hidden (scaffold faded) — the word still stands on its own. */
+.studio-preview.no-bridge .bridge-arc,
+.studio-preview.no-bridge .tile-bridge { display: none; }
+
+/* Teacher note under a preview — educator-only, never on the student page. */
+.teacher-note {
+  border: var(--outline-thin); background: var(--paper);
+  padding: 12px 16px; margin: 16px 0 8px; font-size: 0.92rem;
+}
+.teacher-note strong { font-weight: 800; }
 
 /* ---------- Measure calculators ---------- */
 .calc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }

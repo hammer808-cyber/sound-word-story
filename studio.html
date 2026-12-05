@@ -56,7 +56,7 @@
           <p class="panel-note">Changes update the live preview immediately.</p>
 
           <div class="protected-note">
-            <strong>Protected — cannot be changed here:</strong> the target pattern, the target word, Sound and Word staying together on one page, the full legend on every Sound &amp; Word page, and one pattern per page. Adapting presentation never changes the teaching.
+            <strong>Protected — cannot be changed here:</strong> the thirteen-slot architecture, the taught patterns, the cycle counts, the assessment criteria, and the semantic geometry. Sound and Word stay together on one page; the legend appears only where sound shapes appear. Adapting presentation never changes the teaching.
           </div>
 
           <fieldset>
@@ -89,16 +89,24 @@
                 <option>Cycle B — in development</option>
               </select>
             </div>
+            <div class="field">
+              <label for="cfg-session">Session (filters the preview)</label>
+              <select id="cfg-session">
+                <option value="all" selected>All sessions — full week</option>
+                <option value="1">Session 1 — Warm-up, Teach Card, Tap and Read, Write the Sounds</option>
+                <option value="2">Session 2 — Warm-up, Read It Twice, Trick Words, Sort</option>
+                <option value="3">Session 3 — Warm-up, Encoding in Context, Dictation</option>
+                <option value="4">Session 4 — Warm-up, Fluency Pair, Comprehension + Vocabulary</option>
+                <option value="5">Session 5 — Friday Measure, Brain Break</option>
+              </select>
+            </div>
             <p class="hint">Only the reference placement is available in this prototype.</p>
           </fieldset>
 
           <fieldset>
             <legend>2 — Target reading skill</legend>
-            <div class="radio-row" role="group" aria-label="Target skill">
-              <label class="radio-pill"><input type="radio" name="pattern" value="ing" checked> -ing</label>
-              <label class="radio-pill"><input type="radio" name="pattern" value="ang"> -ang</label>
-            </div>
-            <p class="hint">The target word follows the pattern: -ing → ring, -ang → sang.</p>
+            <p><strong>Step 1 teaches -ang and -ing together as a pair.</strong> Model words: <strong>bang</strong> (b + ang) and <strong>sing</strong> (s + ing). Target words: bang, sang, hang, ring, sing, king. Review words: ran, had, tap, Dan.</p>
+            <p class="hint">One step is one phonics pattern or pattern pair. The patterns, the words, and the counts are protected — they do not change here.</p>
           </fieldset>
 
           <fieldset>
@@ -109,7 +117,7 @@
               <label class="radio-pill"><input type="radio" name="profile" value="connect"> Connect</label>
               <label class="radio-pill"><input type="radio" name="profile" value="apply"> Apply</label>
             </div>
-            <p class="hint">Profiles change presentation only — never difficulty or reading level.</p>
+            <p class="hint">Profiles change presentation only — never difficulty or reading level. Profile names are proposed, not final.</p>
           </fieldset>
 
           <fieldset>
@@ -128,23 +136,19 @@
             </div>
             <div class="field" id="custom-interest-wrap" hidden>
               <label for="cfg-custom">Your context note</label>
-              <input type="text" id="cfg-custom" placeholder="e.g. Our class bell rings at lunch" autocomplete="off">
-              <p class="hint">Your own words. They appear as a context note on the resource — the target words never change.</p>
+              <input type="text" id="cfg-custom" placeholder="e.g. Dan sings in our class" autocomplete="off">
+              <p class="hint">Your own words. They appear as a context note on the Teach Card — the target words and sentences never change.</p>
             </div>
-            <p class="hint">Interests change the context sentence only. They never change the target word or pattern.</p>
+            <p class="hint">Interests are recorded as a context note on the Teach Card and saved with the configuration. The Studio does not write new sentences — the sentences on a resource are the sample week's sentences.</p>
           </fieldset>
 
           <fieldset>
             <legend>5 — Instructional support</legend>
             <div class="check-row">
               <input type="checkbox" id="cfg-bridge" checked>
-              <label for="cfg-bridge">Show the Blending Bridge <span class="hint">— the bridge moves left to right and encourages blending. It never gives answers.</span></label>
+              <label for="cfg-bridge">Show the Blending Bridge <span class="hint">— the bridge moves left to right and encourages blending. It never gives answers. It is a scaffold: hide it once a learner blends without it.</span></label>
             </div>
-            <div class="check-row">
-              <input type="checkbox" id="cfg-practice" checked>
-              <label for="cfg-practice">Include practice words <span class="hint">— up to three words using the same pattern.</span></label>
-            </div>
-            <p class="hint">The full shape legend is always on. It is a protected requirement, not an option.</p>
+            <p class="hint">Scaffolding fades; the system does not. Word counts, patterns, and the legend are protected and never change here.</p>
           </fieldset>
 
           <fieldset>
@@ -152,8 +156,9 @@
             <div class="field">
               <label for="cfg-text">Text size</label>
               <select id="cfg-text">
-                <option value="standard" selected>Standard</option>
-                <option value="large">Large</option>
+                <option value="standard" selected>Standard — 18 pt student text</option>
+                <option value="large">Large — 24 pt</option>
+                <option value="xlarge">Extra large — 32 pt</option>
               </select>
             </div>
             <div class="field">
@@ -161,9 +166,9 @@
               <select id="cfg-density">
                 <option value="roomy" selected>Roomy — default</option>
                 <option value="standard">Standard</option>
-                <option value="compact">Compact — fluent readers only</option>
+                <option value="compact">Compact — reduced density</option>
               </select>
-              <p class="hint">The spacing dial from the Design System: Roomy, Standard, Compact. Nothing in between.</p>
+              <p class="hint">The spacing dial from the Design System: Roomy, Standard, Compact. Student text never shrinks — a page reflows or splits instead.</p>
             </div>
           </fieldset>
 
@@ -173,7 +178,10 @@
               <label class="radio-pill"><input type="radio" name="response" value="say" checked> Say it</label>
               <label class="radio-pill"><input type="radio" name="response" value="point"> Point to it</label>
               <label class="radio-pill"><input type="radio" name="response" value="write"> Write it</label>
+              <label class="radio-pill"><input type="radio" name="response" value="aac"> AAC</label>
+              <label class="radio-pill"><input type="radio" name="response" value="scribe"> Teacher scribes</label>
             </div>
+            <p class="hint">Response method changes how the learner answers, not what is taught. A selection response is not automatically oral decoding — the Studio records what was measured.</p>
           </fieldset>
 
           <fieldset>
@@ -185,7 +193,7 @@
                 <option value="grayscale">Grayscale</option>
                 <option value="ink-saving">Ink-saving</option>
               </select>
-              <p class="hint">Shape + position carry the meaning, so the page still works printed in black and white.</p>
+              <p class="hint">Shape + position carry the meaning, so the page still works printed in black and white. Print controls are prototype — physical print testing is outstanding.</p>
             </div>
           </fieldset>
 
@@ -207,26 +215,38 @@
             <p id="config-summary" class="mb-0" style="font-weight:700"></p>
             <span class="spacer"></span>
             <button type="button" class="btn btn-small" id="print-preview">Print preview</button>
-            <a class="btn btn-small btn-accent" id="print-view-link" href="printable/ring-sound-word.html">Open print view</a>
+            <a class="btn btn-small btn-accent" id="print-view-link" href="printable/teach-card.html">Open print view</a>
           </div>
 
           <div class="tabs no-print" role="tablist" aria-label="Resource preview">
-            <button role="tab" id="tab-tap" aria-controls="panel-tap" aria-selected="true">Tap and Read</button>
-            <button role="tab" id="tab-write" aria-controls="panel-write" aria-selected="false" tabindex="-1">Write the Sounds</button>
-            <button role="tab" id="tab-sort" aria-controls="panel-sort" aria-selected="false" tabindex="-1">Word Sort</button>
-            <button role="tab" id="tab-passage" aria-controls="panel-passage" aria-selected="false" tabindex="-1">Reading Passage</button>
-            <button role="tab" id="tab-comp" aria-controls="panel-comp" aria-selected="false" tabindex="-1">Comprehension</button>
-            <button role="tab" id="tab-teach" aria-controls="panel-teach" aria-selected="false" tabindex="-1">Teach Card</button>
-            <button role="tab" id="tab-cards" aria-controls="panel-cards" aria-selected="false" tabindex="-1">Sound Cards</button>
+            <button role="tab" id="tab-warmup" aria-controls="panel-warmup" aria-selected="false" tabindex="-1" data-sessions="1 2 3 4">Warm-up</button>
+            <button role="tab" id="tab-teach" aria-controls="panel-teach" aria-selected="true" data-sessions="1">Teach Card</button>
+            <button role="tab" id="tab-tap" aria-controls="panel-tap" aria-selected="false" tabindex="-1" data-sessions="1">Tap and Read</button>
+            <button role="tab" id="tab-write" aria-controls="panel-write" aria-selected="false" tabindex="-1" data-sessions="1">Write the Sounds</button>
+            <button role="tab" id="tab-readtwice" aria-controls="panel-readtwice" aria-selected="false" tabindex="-1" data-sessions="2">Read It Twice</button>
+            <button role="tab" id="tab-trick" aria-controls="panel-trick" aria-selected="false" tabindex="-1" data-sessions="2">Trick Words</button>
+            <button role="tab" id="tab-sort" aria-controls="panel-sort" aria-selected="false" tabindex="-1" data-sessions="2">Word Sort</button>
+            <button role="tab" id="tab-encode" aria-controls="panel-encode" aria-selected="false" tabindex="-1" data-sessions="3">Encoding</button>
+            <button role="tab" id="tab-dictation" aria-controls="panel-dictation" aria-selected="false" tabindex="-1" data-sessions="3">Dictation</button>
+            <button role="tab" id="tab-fluency" aria-controls="panel-fluency" aria-selected="false" tabindex="-1" data-sessions="4">Fluency Pair</button>
+            <button role="tab" id="tab-comp" aria-controls="panel-comp" aria-selected="false" tabindex="-1" data-sessions="4">Comprehension</button>
+            <button role="tab" id="tab-friday" aria-controls="panel-friday" aria-selected="false" tabindex="-1" data-sessions="5">Friday Measure</button>
+            <button role="tab" id="tab-break" aria-controls="panel-break" aria-selected="false" tabindex="-1" data-sessions="5">Brain Break</button>
           </div>
 
-          <div role="tabpanel" id="panel-tap" aria-labelledby="tab-tap"></div>
+          <div role="tabpanel" id="panel-warmup" aria-labelledby="tab-warmup" hidden></div>
+          <div role="tabpanel" id="panel-teach" aria-labelledby="tab-teach"></div>
+          <div role="tabpanel" id="panel-tap" aria-labelledby="tab-tap" hidden></div>
           <div role="tabpanel" id="panel-write" aria-labelledby="tab-write" hidden></div>
+          <div role="tabpanel" id="panel-readtwice" aria-labelledby="tab-readtwice" hidden></div>
+          <div role="tabpanel" id="panel-trick" aria-labelledby="tab-trick" hidden></div>
           <div role="tabpanel" id="panel-sort" aria-labelledby="tab-sort" hidden></div>
-          <div role="tabpanel" id="panel-passage" aria-labelledby="tab-passage" hidden></div>
+          <div role="tabpanel" id="panel-encode" aria-labelledby="tab-encode" hidden></div>
+          <div role="tabpanel" id="panel-dictation" aria-labelledby="tab-dictation" hidden></div>
+          <div role="tabpanel" id="panel-fluency" aria-labelledby="tab-fluency" hidden></div>
           <div role="tabpanel" id="panel-comp" aria-labelledby="tab-comp" hidden></div>
-          <div role="tabpanel" id="panel-teach" aria-labelledby="tab-teach" hidden></div>
-          <div role="tabpanel" id="panel-cards" aria-labelledby="tab-cards" hidden></div>
+          <div role="tabpanel" id="panel-friday" aria-labelledby="tab-friday" hidden></div>
+          <div role="tabpanel" id="panel-break" aria-labelledby="tab-break" hidden></div>
 
           <div class="card card-cream no-print" style="margin-top:24px">
             <h3>Recent activity</h3>
@@ -239,10 +259,10 @@
       <div class="callout" style="margin-top:36px">
         <h2>Prototype limitations — read before using</h2>
         <ul>
-          <li>Only the reference placement (Year 1 → Unit 7 → Step 1 → Cycle A) and the -ang / -ing patterns exist here. Other placements, units, and patterns are in development.</li>
-          <li>Interests change the context sentence only. The Studio does not generate new phonics content, and nothing it produces has been validated.</li>
+          <li>Only the reference placement (Year 1 → Unit 7 → Step 1 → Cycle A) and Step 1 (-ang / -ing) exist here. Other placements, units, and patterns are in development.</li>
+          <li>The Studio does not generate new phonics content. Interests are recorded as a context note; the words and sentences on a resource are the sample week's words and sentences.</li>
           <li>Saved configurations live in this browser only. There is no account, no sync, and nothing is sent to a server.</li>
-          <li>Print output is a browser print of the preview. Print-specific page furniture (margins, page numbers) is basic in this prototype.</li>
+          <li>Print output is a browser print of the preview. Print controls are prototype — physical print testing is outstanding.</li>
           <li>The Studio is a demonstration of the workflow. The finished tool will add more placements, more patterns, and educator review before any resource is treated as classroom-ready.</li>
         </ul>
       </div>

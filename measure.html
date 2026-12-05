@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SWS Measure — Sound, Word, Story</title><meta name="description" content="SWS Measure is a prototype demonstration of assessment and decision-support tools for educators: reading accuracy, correct words per minute, a sentence dictation rubric, and comprehension.">
+<title>SWS Measure — Sound, Word, Story</title><meta name="description" content="SWS Measure is a prototype demonstration of the Friday Measure and Gate G3 from Sound, Word, Story: cold words, cold passage, dictation, comprehension, and sentence repair.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo-app-icon.png" type="image/png">
@@ -33,34 +33,136 @@
     <div class="wrap">
       <p class="eyebrow"><span class="tick"></span>SWS Measure · Prototype demonstration</p>
       <h1>SWS Measure</h1>
-      <p class="lede">Assessment and decision support for educators — a demonstration of the tools SWS Measure will offer, built around the same target patterns taught in Sound, Word, Story.</p>
+      <p class="lede">The Friday Measure and Gate G3 from Sound, Word, Story — the cold checks that decide whether a learner advances, re-teaches one pattern, or repeats a cycle. Built from Design and Scopes v5 and the sample week SWS-Y1-U07-ST1-CY-A (Year 1, Unit 7, -ang / -ing, Cycle A).</p>
       <div class="callout callout-yellow">
         <span class="proto-tag">Prototype demonstration</span>
         <p><strong>Prototype demonstration. All data shown is sample data.</strong> SWS Measure collects no identifiable student information, makes no diagnostic claims, and does not determine disabilities or eligibility. Instructional suggestions are decision support for a professional, not automated placement.</p>
       </div>
 
-      <h2>Assessment types</h2>
-      <p>SWS Measure organises checks by purpose, so each result points at a next instructional step rather than a score on its own.</p>
-      <div class="grid-3">
+      <h2>Gate G3 — what moves a learner on</h2>
+      <p>A step is taught over a four-week cycle (A introduce, B consolidate, C independence, D review and assess). The advancement decision is made in Cycle Week C, on cold evidence only. Friday is cold: nothing on the Friday Measure was practised that week. <strong>Only cold evidence moves a student — a practised score never does.</strong></p>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption class="visually-hidden">Gate G3 criteria, Cycle C</caption>
+          <thead>
+            <tr><th scope="col">Check</th><th scope="col">Gate G3 criterion</th><th scope="col">If it is not met</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Cold words</td><td>9–10 / 10</td><td>7–8 / 10: re-teach only the missed pattern. 0–6 / 10: repeat the cycle with smaller sets.</td></tr>
+            <tr><td>Dictation</td><td>7–8 / 8</td><td>Below 7 / 8: the gate is not met.</td></tr>
+            <tr><td>Cold passage accuracy (Year 1)</td><td>90% or better</td><td>Below 90%: the gate is not met.</td></tr>
+            <tr><td>Prompts on the cold passage</td><td>1 or fewer</td><td>More than 1: the gate is not met.</td></tr>
+            <tr><td>Comprehension</td><td>2 / 2</td><td>Below 2 / 2: the gate is not met.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A pattern is mastered when it meets the cold criteria twice, at least a week apart, and again on the monthly mixed review a month later. Data decides, the calendar does not: a cycle is stretched or repeated on the Friday rule, never because the calendar says the next unit starts.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Working calculators — the Friday Measure</h2>
+        <p class="lede">Try the calculators below. They run entirely in your browser — nothing is saved or sent anywhere. All data is demonstration data. The demonstration words are <strong>bang, sang, hang, ring, sing, king, ran, had, tap, Dan, rang, wing, map, fang</strong>, from the target patterns <strong>-ang</strong> and <strong>-ing</strong>.</p>
+      </div>
+      <div class="calc-grid">
         <article class="card">
-          <h3>Daily instructional observations</h3>
-          <p>Brief notes an educator makes during teaching — which sounds a learner blends, which target words they read, and where they hesitate. These observations guide the next lesson, not a formal score.</p>
+          <h3>Friday Measure — cold words</h3>
+          <p>Enter the cold words read correctly, out of 10. Friday is cold: these words were not practised this week.</p>
+          <form id="cold-form" novalidate>
+            <div class="field">
+              <label for="cold-words">Cold words correct / 10</label>
+              <input type="number" id="cold-words" min="0" max="10" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="cold-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Check the gate</button>
+          </form>
+          <div class="calc-result" id="cold-result" aria-live="polite" hidden></div>
+          <p class="hint">9–10 advance; 7–8 re-teach only the missed pattern; 0–6 repeat the cycle with smaller sets.</p>
         </article>
+
         <article class="card">
-          <h3>Independent Check</h3>
-          <p>A short check of a target pattern, such as -ang or -ing, read or spelled without help. It shows what a learner can do on their own right now.</p>
+          <h3>Cold passage — 35 words</h3>
+          <p>Enter the result of the timed cold passage from the sample week: “The king has a big ring.” and the lines that follow it, 35 words in all.</p>
+          <form id="passage-form" novalidate>
+            <div class="field">
+              <label for="passage-correct">Words correct / 35</label>
+              <input type="number" id="passage-correct" min="0" max="35" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="passage-errors">Errors</label>
+              <input type="number" id="passage-errors" min="0" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="passage-seconds">Time in seconds</label>
+              <input type="number" id="passage-seconds" min="1" step="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="passage-prompts">Prompts</label>
+              <input type="number" id="passage-prompts" min="0" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="passage-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Calculate WCPM and accuracy</button>
+          </form>
+          <div class="calc-result" id="passage-result" aria-live="polite" hidden></div>
+          <p class="hint">WCPM = words correct ÷ seconds × 60. Accuracy = words correct ÷ (words correct + errors) × 100. The gate is accuracy 90% or better and prompts 1 or fewer.</p>
         </article>
+
         <article class="card">
-          <h3>Transfer Check</h3>
-          <p>A check of the same pattern in new words or a new sentence, away from the page where it was taught. It shows whether the learning travels beyond the teaching page.</p>
+          <h3>Dictation</h3>
+          <p>Enter the dictation words spelled correctly, out of 8. In the sample week the dictation list is bang, sang, hang, ring, sing, king, map, had, with the sentence “The king can sing.”</p>
+          <form id="dictation-form" novalidate>
+            <div class="field">
+              <label for="dictation-correct">Dictation correct / 8</label>
+              <input type="number" id="dictation-correct" min="0" max="8" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="dictation-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Check the gate</button>
+          </form>
+          <div class="calc-result" id="dictation-result" aria-live="polite" hidden></div>
+          <p class="hint">Gate G3: dictation 7–8 / 8.</p>
         </article>
+
         <article class="card">
-          <h3>Retention Check</h3>
-          <p>A repeat check after time has passed since the pattern was taught. It shows whether the learning has held, or whether it needs revisiting.</p>
+          <h3>Comprehension</h3>
+          <p>Enter the cold-passage questions answered correctly, out of 2. In the sample week the questions are “Who has a big ring?” and “What did Dan and the king do?”</p>
+          <form id="comprehension-form" novalidate>
+            <div class="field">
+              <label for="comp-correct">Comprehension correct / 2</label>
+              <input type="number" id="comp-correct" min="0" max="2" step="1" inputmode="numeric">
+            </div>
+            <div class="form-error" id="comp-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Check the gate</button>
+          </form>
+          <div class="calc-result" id="comp-result" aria-live="polite" hidden></div>
+          <p class="hint">Gate G3: comprehension 2 / 2.</p>
         </article>
+
         <article class="card">
-          <h3>Benchmark</h3>
-          <p>A broader check across the patterns taught so far, used to step back and look at progress over a longer stretch of teaching. It informs planning, not placement.</p>
+          <h3>Sentence repair check</h3>
+          <p>Each sentence below has 2 mistakes. Choose the fixed sentence for each one. Each fix is a capital plus a full stop.</p>
+          <form id="repair-form" novalidate>
+            <fieldset>
+              <legend>1. dan can sing</legend>
+              <label><input type="radio" name="repair-1" value="wrong"> dan can sing</label><br>
+              <label><input type="radio" name="repair-1" value="correct"> Dan can sing.</label>
+            </fieldset>
+            <fieldset>
+              <legend>2. the king sang and sang</legend>
+              <label><input type="radio" name="repair-2" value="wrong"> the king sang and sang</label><br>
+              <label><input type="radio" name="repair-2" value="correct"> The king sang and sang.</label>
+            </fieldset>
+            <fieldset>
+              <legend>3. hang the ring on the wall</legend>
+              <label><input type="radio" name="repair-3" value="wrong"> hang the ring on the wall</label><br>
+              <label><input type="radio" name="repair-3" value="correct"> Hang the ring on the wall.</label>
+            </fieldset>
+            <div class="form-error" id="repair-error" hidden></div>
+            <button class="btn btn-primary" type="submit">Check the sentences</button>
+          </form>
+          <div class="calc-result" id="repair-result" aria-live="polite" hidden></div>
+          <p class="hint">From the sample week, Friday Measure: each sentence has 2 mistakes — a capital plus a full stop.</p>
         </article>
       </div>
     </div>
@@ -69,120 +171,56 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>Working calculators</h2>
-        <p class="lede">Try the calculators below. They run entirely in your browser — nothing is saved or sent anywhere. The demonstration words used here are <strong>ring, sing, king, wing, sang, bang, rang,</strong> and <strong>hang</strong>, from the target patterns <strong>-ang</strong> and <strong>-ing</strong>.</p>
+        <h2>Fluency targets</h2>
+        <p class="lede">The system’s fluency targets, on a cold decodable passage at 90% accuracy or better.</p>
       </div>
-      <div class="calc-grid">
-        <article class="card">
-          <h3>Reading accuracy</h3>
-          <p>Enter the words attempted and the errors made while reading aloud.</p>
-          <form id="accuracy-form" novalidate>
-            <div class="field">
-              <label for="acc-attempted">Words attempted</label>
-              <input type="number" id="acc-attempted" min="1" step="1" inputmode="numeric">
-            </div>
-            <div class="field">
-              <label for="acc-errors">Errors</label>
-              <input type="number" id="acc-errors" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="form-error" id="acc-error" hidden></div>
-            <button class="btn btn-primary" type="submit">Calculate accuracy</button>
-          </form>
-          <div class="calc-result" id="acc-result" aria-live="polite" hidden></div>
-          <p class="hint">Commonly used descriptive bands, shown for demonstration — SWS has not validated cut scores: 95–100% Independent, 90–94% Instructional, below 90% Frustration.</p>
-        </article>
-
-        <article class="card">
-          <h3>Correct words per minute</h3>
-          <p>Enter the words read correctly and the time taken, in seconds.</p>
-          <form id="cwpm-form" novalidate>
-            <div class="field">
-              <label for="cwpm-correct">Words read correctly</label>
-              <input type="number" id="cwpm-correct" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="field">
-              <label for="cwpm-seconds">Seconds taken</label>
-              <input type="number" id="cwpm-seconds" min="1" step="1" inputmode="numeric">
-            </div>
-            <div class="form-error" id="cwpm-error" hidden></div>
-            <button class="btn btn-primary" type="submit">Calculate CWPM</button>
-          </form>
-          <div class="calc-result" id="cwpm-result" aria-live="polite" hidden></div>
-          <p class="hint">Correct words per minute (CWPM) is the number of words read correctly in one minute. It is a fluency measure, not a judgement of a learner.</p>
-        </article>
-
-        <article class="card">
-          <h3>Sentence dictation rubric</h3>
-          <p>Sample rubric for demonstration. Score each criterion 0, 1, or 2 for a dictated sentence using a target word such as <strong>sing</strong> or <strong>bang</strong>.</p>
-          <form id="dictation-form" novalidate>
-            <div class="field">
-              <label for="rub-all-sounds">All sounds represented</label>
-              <select id="rub-all-sounds" class="rubric-score">
-                <option value="0">0 — Not yet</option>
-                <option value="1">1 — Partly</option>
-                <option value="2">2 — Yes</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="rub-order">Correct letter order</label>
-              <select id="rub-order" class="rubric-score">
-                <option value="0">0 — Not yet</option>
-                <option value="1">1 — Partly</option>
-                <option value="2">2 — Yes</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="rub-pattern">Target pattern spelled correctly (-ang/-ing)</label>
-              <select id="rub-pattern" class="rubric-score">
-                <option value="0">0 — Not yet</option>
-                <option value="1">1 — Partly</option>
-                <option value="2">2 — Yes</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="rub-spaces">Spaces between words</label>
-              <select id="rub-spaces" class="rubric-score">
-                <option value="0">0 — Not yet</option>
-                <option value="1">1 — Partly</option>
-                <option value="2">2 — Yes</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="rub-capital">Capital letter and period as taught</label>
-              <select id="rub-capital" class="rubric-score">
-                <option value="0">0 — Not yet</option>
-                <option value="1">1 — Partly</option>
-                <option value="2">2 — Yes</option>
-              </select>
-            </div>
-            <button class="btn btn-primary" type="submit">Calculate total</button>
-          </form>
-          <div class="calc-result" id="dictation-result" aria-live="polite" hidden></div>
-        </article>
-
-        <article class="card">
-          <h3>Comprehension</h3>
-          <p>Enter how many questions were answered correctly on your own, and how many with support, out of the same total.</p>
-          <form id="comprehension-form" novalidate>
-            <div class="field">
-              <label for="comp-own">Questions answered correctly on your own</label>
-              <input type="number" id="comp-own" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="field">
-              <label for="comp-supported">Questions answered correctly with support</label>
-              <input type="number" id="comp-supported" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="field">
-              <label for="comp-total">Total questions</label>
-              <input type="number" id="comp-total" min="1" step="1" inputmode="numeric">
-            </div>
-            <div class="form-error" id="comp-error" hidden></div>
-            <button class="btn btn-primary" type="submit">Calculate comprehension</button>
-          </form>
-          <div class="calc-result" id="comp-result" aria-live="polite" hidden></div>
-          <p class="hint">The gap between the independent and supported results informs instructional support decisions — it shows what support makes possible that a learner cannot yet do alone.</p>
-        </article>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption class="visually-hidden">System fluency targets on a cold decodable passage at 90% accuracy or better</caption>
+          <thead>
+            <tr><th scope="col">Point in Year 1</th><th scope="col">Target</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>End of Unit 6 (Week 14)</td><td>About 15–20 WCPM</td></tr>
+            <tr><td>End of Unit 10 (Week 24)</td><td>About 30–40 WCPM</td></tr>
+            <tr><td>End of year (Week 35)</td><td>About 50–60 WCPM</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p>These are direction, not a pass mark: a student is judged against their own Fridays and against the screening instrument their school uses. For reference, Hasbrouck &amp; Tindal (2017) oral reading fluency norms, 50th percentile, Grade 1: winter 29 WCPM, spring 60 WCPM. Acadience Reading benchmark goals, Grade 1: 23 WCPM in winter, 47 in spring.</p>
+      <p><strong>Use one instrument and stay with it — norms from different instruments are not interchangeable.</strong></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>The four records</h2>
+        <p class="lede">Four records, and no more. A field that does not change a decision does not go on the tracker.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption class="visually-hidden">The four records in the SWS tracking system</caption>
+          <thead>
+            <tr><th scope="col">Record</th><th scope="col">Fields</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1. Daily quick check (1 minute, after the teach slots)</td><td>Date, pattern, words read / 10, prompts, error type — V vowel, W welded / pattern, B blend, G guessed.</td></tr>
+            <tr><td>2. Weekly Friday measure (Session 5)</td><td>Cold words / 10, dictation / 8, sentence rubric / 5, cold passage Trial 1 (correct, errors, time in seconds, WCPM, accuracy %, prompts), Trial 2 WCPM, comprehension / 2, Trick Words read / 3 and spelled / 3.</td></tr>
+            <tr><td>3. Mastery map (one row per pattern)</td><td>Pattern, date introduced, date of first cold 9–10, date of first 90% cold passage, review date (+4 weeks).</td></tr>
+            <tr><td>4. Decision log (one line per week)</td><td>Week, decision (advance / re-teach pattern / repeat), reason in one line, next week’s step.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Never record “done”, never average a practised score with a cold score, never log a percent without its denominator.</p>
+
+      <h2>Assessment cadence</h2>
+      <ul>
+        <li><strong>Daily:</strong> quick check (1 minute, after the teach slots).</li>
+        <li><strong>Weekly:</strong> Friday measure (Session 5).</li>
+        <li><strong>Monthly:</strong> benchmark — cold mixed word list, cold passage, dictation, retell — at the end of Cycle Week D.</li>
+        <li><strong>Term:</strong> screening with a standardised measure (for example, Acadience / DIBELS). Screening is for the school’s records and for catching a student the weekly system has missed — it never replaces the Friday measure as the advancement decision.</li>
+      </ul>
     </div>
   </section>
 
@@ -196,19 +234,19 @@
         <table class="data-table">
           <caption class="visually-hidden">Sample decision log — demonstration data only</caption>
           <thead>
-            <tr><th scope="col">Date</th><th scope="col">Check type</th><th scope="col">Result</th><th scope="col">Next instructional step</th></tr>
+            <tr><th scope="col">Week</th><th scope="col">Result</th><th scope="col">Decision</th><th scope="col">Next step</th></tr>
           </thead>
           <tbody>
-            <tr><td>Sample — Week 1</td><td>Independent Check</td><td>Sample learner A — 8 of 10 -ing words read correctly</td><td>Re-teach -ing with Sound &amp; Word page</td></tr>
-            <tr><td>Sample — Week 2</td><td>Transfer Check</td><td>Sample learner B — target word read in a new sentence</td><td>Move target word to Story</td></tr>
-            <tr><td>Sample — Week 3</td><td>Retention Check</td><td>Sample learner C — -ang words spelled correctly after a break</td><td>Continue current placement</td></tr>
+            <tr><td>Sample — Cycle C, week 1</td><td>Cold words 9 / 10, dictation 7 / 8, cold passage 92%, prompts 1, comprehension 2 / 2</td><td>Advance</td><td>Move to the next step</td></tr>
+            <tr><td>Sample — Cycle C, week 2</td><td>Cold words 8 / 10, dictation 7 / 8, cold passage 90%, prompts 1, comprehension 2 / 2</td><td>Re-teach pattern</td><td>Re-teach only the missed pattern</td></tr>
+            <tr><td>Sample — Cycle C, week 3</td><td>Cold words 5 / 10, dictation 5 / 8, cold passage 80%, prompts 2, comprehension 1 / 2</td><td>Repeat</td><td>Repeat the cycle with smaller sets</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="muted">Sample learner A/B/C — demonstration data only. No real student names or results are shown here.</p>
+      <p class="muted">Demonstration data only. No real student names or results are shown here.</p>
       <div class="callout callout-cream">
         <h3>About data in this demonstration</h3>
-        <p class="mb-0">SWS Measure does not store data in this demonstration. In a future version, educator-entered data would stay under the educator's control.</p>
+        <p class="mb-0">SWS Measure does not store data in this demonstration. In a future version, educator-entered data would stay under the educator’s control.</p>
       </div>
     </div>
   </section>

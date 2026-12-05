@@ -1,4 +1,7 @@
 /* Sound, Word, Story — Learning System pathway diagram.
+   Design and Scopes v5 hierarchy, 8 levels:
+   Scope → Unit → Step → Cycle → Week → Session → Slot →
+   Measure / Decision.
    One detail panel, one open node at a time. Buttons are natively
    keyboard-operable; ArrowUp/ArrowDown move between nodes. */
 
@@ -6,37 +9,37 @@
   "use strict";
 
   var DATA = {
-    pathway: {
-      title: "Instructional Pathway",
-      body: "The full sequence of learning in Sound, Word, Story — from the first sounds a learner hears to reading connected text with confidence. The pathway sets the order skills are taught in, so every new step builds on what the learner already knows. A learner is placed somewhere along it by learning need and prerequisite knowledge, never by chronological age."
+    scope: {
+      title: "Scope",
+      body: "The year-long sequence of learning — what is taught, in what order, over the whole year. Year 1 runs Units 1–14 over 36 weeks, from letters and sounds to multisyllabic words, plus a benchmark week. The Pre-Reader year runs 36 weeks too: a 4-week readiness block, then Fundations Level K Units 1–5, with Heggerty phonemic awareness alongside. A scope sets the order; it never sets the pace — the Friday rule decides when a learner moves on."
     },
     unit: {
       title: "Unit",
-      body: "A group of related steps that teach one pattern family together. A unit gathers the steps for a small set of patterns — for example, the -ang and -ing patterns — and keeps them together until the learner can use them reliably. Units are the level at which a teacher plans a run of teaching over several weeks."
+      body: "A group of related steps that teach one pattern family together. For example, Year 1 Unit 7 covers glued ng / nk — ang, ing, ong, ung, ank, ink, onk, unk — over 3 weeks (weeks 15–17). A unit is the level at which a teacher plans a run of teaching over several weeks."
     },
     step: {
       title: "Step",
-      body: "One teachable piece of a unit, such as introducing the -ing pattern. A step is small enough to teach, practise, and check in a few sessions, and clear enough that the teacher can tell whether the learner has got it. Steps are taught in order inside a unit, because each one assumes the last."
+      body: "One phonics pattern or pattern pair — for example, -ang / -ing, Step 1 of Unit 7. A step is small enough to teach, practise, and check, and clear enough that the teacher can tell whether the learner has got it. Steps are taught in order inside a unit, because each one assumes the last."
     },
     cycle: {
-      title: "Learning Cycle",
-      body: "The repeated teaching loop inside a step: teach, practise, check, and respond. Each cycle revisits the same pattern with fresh words, so the learning is built up rather than taught once and left behind. A step usually takes more than one cycle, and the teacher decides when the learner is ready to move on."
+      title: "Cycle",
+      body: "Four weeks on one step: A Introduce, B Consolidate, C Independence, D Review & assess. Support fades inside the cycle; the content does not change. In Cycle A the sound boxes are printed and the word bank comes with examples; in Cycle B the boxes fade to the first sound given and the bank loses its examples; in Cycle C there is no word bank at all, and the cold list and cold passage are the advancement decision; in Cycle D the new step takes the teach slots and this step moves into mixed review."
+    },
+    week: {
+      title: "Week",
+      body: "One teaching week of one step — five sessions of 20–25 minutes each, plus a 5-minute take-home. The sessions are numbered, not named, so the week survives a no-school day: a missed session is the next session, not a lost day. The slot order is fixed; only the content swaps. New content appears only in Session 1."
     },
     session: {
       title: "Session",
-      body: "One teaching sitting — one lesson. Five sessions make up one learning cycle: explicit teaching first, then guided practice, then independent performance, and finally reading the pattern in a Story passage with a review. The session is where the teacher and learner actually meet the pattern, with blocks, words, and print."
+      body: "One teaching sitting, numbered 1–5 within the week. Session 1 (25 min) teaches the new pattern; Session 2 (25 min) reads and writes sentences, Trick Words, and sort; Session 3 (20 min) encodes in context and dictates; Session 4 (20 min) pairs fluency with comprehension and vocabulary; Session 5 (25 min) is the Friday measure, then a brain break. No new teaching happens in Session 5."
     },
-    activity: {
-      title: "Activity",
-      body: "A single task inside a session, such as tapping each sound in a word, building a word from its blocks, or reading a short list of pattern words. Activities are short and have one clear job, so the learner always knows what they are being asked to do — and the teacher can see exactly where it goes well and where it stalls."
+    slot: {
+      title: "Slot",
+      body: "One activity type in the weekly template, numbered 0–12. Slot 0 is the warm-up — never skipped, 2 minutes, cumulative deck of every pattern taught so far. Slots 1–3 teach, tap and read, and write the sounds; slots 4–6 read and write sentences, Trick Words, and sort; slots 7–8 encode and dictate; slots 9–10 pair fluency with comprehension; slot 11 is the Friday measure; slot 12 is the brain break, after the work. A slot has one job, and its rule never changes — only its content swaps."
     },
-    evidence: {
-      title: "Assessment Evidence",
-      body: "What the teacher sees and records while the learner works: which words were read correctly, where blending broke down, and what the learner managed on their own. Evidence is gathered during ordinary teaching, not only in separate tests, so it shows what the learner can do in real reading, not just what they can do on a test day."
-    },
-    response: {
-      title: "Instructional Response",
-      body: "What the teacher does next, based on the evidence: move on to the next step, give more practice at the same step, or reteach with a different presentation. The response is the point of gathering evidence — assessment that does not change what happens next is just paperwork. Every cycle ends with a decision, and the decision is recorded."
+    measure: {
+      title: "Measure / Decision",
+      body: "What the teacher records, and what happens next. The daily quick check (1 minute, after the teach slots), the weekly Friday measure (cold words /10, dictation /8, sentence rubric /5, cold passage Trials 1 and 2, comprehension /2, Trick Words read and spelled /3), the mastery map (one row per pattern), and the decision log (one line per week: advance, re-teach pattern, or repeat). Gate G3 decides in Cycle Week C: cold words 9–10/10, dictation 7–8/8, cold passage accuracy 90% or better with 1 or fewer prompts, comprehension 2/2. Data decides; the calendar does not."
     }
   };
 

@@ -1,50 +1,63 @@
 /* Sound, Word, Story — homepage interactions.
-   Hero word builder + profile switcher. No audio, no tracking. */
+   Hero Teach Card (two patterns, three steps) + profile switcher.
+   No audio, no tracking. */
 
 (function () {
   "use strict";
   var reduced = window.swsReducedMotion || false;
 
-  /* ---------- Hero word builder: "ring" ---------- */
+  /* ---------- Hero Teach Card: -ang (bang) / -ing (sing) ---------- */
   var builder = document.getElementById("hero-builder");
   if (builder) {
-    var blocks = Array.prototype.slice.call(builder.querySelectorAll(".sound-block"));
-    var bridge = builder.querySelector(".blend-bridge");
-    var wordChip = builder.querySelector(".target-chip");
-    var done = builder.querySelector(".done-check");
+    var patternBtns = Array.prototype.slice.call(builder.querySelectorAll("[data-pattern]"));
+    var panels = Array.prototype.slice.call(builder.querySelectorAll("[data-pattern-panel]"));
     var stepBtns = Array.prototype.slice.call(builder.querySelectorAll("[data-build-step]"));
     var resetBtn = builder.querySelector("[data-build-reset]");
     var timers = [];
+    var pattern = "ang";
+    var step = "none";
 
     function clearTimers() { timers.forEach(clearTimeout); timers = []; }
     function later(fn, ms) { timers.push(setTimeout(fn, reduced ? 0 : ms)); }
 
-    function setState(step) {
-      clearTimers();
-      /* Reset everything first. */
-      blocks.forEach(function (b) { b.classList.add("is-hidden"); b.classList.remove("is-dim"); });
-      if (bridge) bridge.classList.remove("is-done");
-      if (wordChip) wordChip.hidden = true;
-      if (done) { done.classList.remove("is-done"); done.querySelector(".check-box").textContent = ""; }
+    function panel() {
+      return builder.querySelector('[data-pattern-panel="' + pattern + '"]');
+    }
 
+    function render() {
+      clearTimers();
+      panels.forEach(function (p) { p.hidden = p.getAttribute("data-pattern-panel") !== pattern; });
+      patternBtns.forEach(function (b) {
+        var active = b.getAttribute("data-pattern") === pattern;
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
       stepBtns.forEach(function (b) {
         var active = b.getAttribute("data-build-step") === step;
         b.setAttribute("aria-pressed", active ? "true" : "false");
       });
 
-      if (step === "sound") {
-        blocks.forEach(function (b, i) {
-          later(function () { b.classList.remove("is-hidden"); }, 250 * (i + 1));
-        });
-      }
+      var p = panel();
+      if (!p) return;
+      var sound = p.querySelector(".teach-sound");
+      var build = p.querySelector(".teach-build");
+      var read = p.querySelector(".teach-read");
+      var bridge = p.querySelector(".blend-bridge");
+      var done = p.querySelector(".done-check");
+      [sound, build, read].forEach(function (el) { if (el) el.hidden = true; });
+      if (bridge) bridge.classList.remove("is-done");
+      if (done) { done.classList.remove("is-done"); done.querySelector(".check-box").textContent = ""; }
+
+      if (step === "sound" && sound) sound.hidden = false;
       if (step === "build") {
-        blocks.forEach(function (b) { b.classList.remove("is-hidden"); });
+        if (sound) sound.hidden = false;
+        if (build) build.hidden = false;
         if (bridge) later(function () { bridge.classList.add("is-done"); }, 150);
       }
       if (step === "read") {
-        blocks.forEach(function (b) { b.classList.remove("is-hidden"); });
+        if (sound) sound.hidden = false;
+        if (build) build.hidden = false;
         if (bridge) bridge.classList.add("is-done");
-        if (wordChip) later(function () { wordChip.hidden = false; }, 200);
+        if (read) later(function () { read.hidden = false; }, 200);
         if (done) later(function () {
           done.classList.add("is-done");
           done.querySelector(".check-box").textContent = "✓";
@@ -52,11 +65,14 @@
       }
     }
 
-    stepBtns.forEach(function (b) {
-      b.addEventListener("click", function () { setState(b.getAttribute("data-build-step")); });
+    patternBtns.forEach(function (b) {
+      b.addEventListener("click", function () { pattern = b.getAttribute("data-pattern"); render(); });
     });
-    if (resetBtn) resetBtn.addEventListener("click", function () { setState("none"); });
-    setState("none");
+    stepBtns.forEach(function (b) {
+      b.addEventListener("click", function () { step = b.getAttribute("data-build-step"); render(); });
+    });
+    if (resetBtn) resetBtn.addEventListener("click", function () { step = "none"; render(); });
+    render();
   }
 
   /* ---------- Homepage profile switcher ---------- */
@@ -68,19 +84,19 @@
     var copy = {
       discover: {
         title: "Discover — Early years",
-        text: "Big blocks, big type, and the most room on the page. Built for the youngest learners and anyone meeting a pattern for the first time. Same skill, same words — a younger presentation, not an easier one."
+        text: "Warm header, explicit action cue, generous whitespace. Context: play and familiar experiences — bang, ring, sing: sounds in play and music. Same ten words, same teaching — a younger presentation, not an easier one."
       },
       explore: {
         title: "Explore — Elementary",
-        text: "The standard presentation: full legend, clear steps, roomy spacing. The reference presentation used across most of the sample resources on this site."
+        text: "Structured editorial header and clear numbered activities. Context: exploration and everyday discoveries — hang, ring, sing: a classroom exploration or performance. The reference presentation used across most of the sample resources on this site."
       },
       connect: {
         title: "Connect — Adolescent",
-        text: "Same sounds, same words, same legend — a plainer, more mature frame with less decorative color outside the instructional shapes. Built for older learners who should never be handed babyish materials."
+        text: "Neutral-led editorial layout with a strong black heading. Context: music, hobbies and contemporary interests — sing, ring, bang: music rehearsal and sound effects. Same sounds, same words, same legend — a plainer, more mature frame."
       },
       apply: {
         title: "Apply — Adult",
-        text: "Compact and professional. The system stays exactly the same — blue square, pink circle, white bar, yellow target — presented the way an adult learner deserves to see it."
+        text: "Quiet professional framing, direct instructions, no childish imagery. Context: everyday life and individual interests — hang, ring, sing: daily routines and personal interests. The system stays exactly the same, presented the way an adult learner deserves to see it."
       }
     };
 
